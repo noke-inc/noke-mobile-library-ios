@@ -40,3 +40,6 @@ Carthage/Build
 
 # SwiftPM (library package: do not commit resolved pins)
 Package.resolved
+
+# SwiftPM / Xcode generated workspace
+.swiftpm/
