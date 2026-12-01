@@ -215,8 +215,8 @@ public final class DefaultPhoneKeyClient: PhoneKeyCoreClient {
         guard let acl = json["acl"] as? [String: Any],
               let signature = json["aclSignature"] as? String,
               let binary = json["aclBinary"] as? String,
-              let issued = (acl["issuedAt"] as? String).flatMap(parseDate),
-              let expires = (acl["expiresAt"] as? String).flatMap(parseDate) else {
+              let issued = parseDate(acl["issuedAt"]),
+              let expires = parseDate(acl["expiresAt"]) else {
             return .failure(NokeMobileLibraryError.decodingFailed(underlyingError: "ACL fields missing"))
         }
         return .success(BulkPhoneKeyAcl(result: "success",
@@ -227,7 +227,14 @@ public final class DefaultPhoneKeyClient: PhoneKeyCoreClient {
                                         expiresAt: expires))
     }
 
-    private static func parseDate(_ value: String) -> Date? {
+    private static func parseDate(_ value: Any?) -> Date? {
+        if let seconds = value as? TimeInterval {
+            return Date(timeIntervalSince1970: seconds)
+        }
+        guard let value = value as? String else { return nil }
+        if let seconds = TimeInterval(value) {
+            return Date(timeIntervalSince1970: seconds)
+        }
         let plain = ISO8601DateFormatter()
         let fractional = ISO8601DateFormatter()
         fractional.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
