@@ -66,7 +66,7 @@ public final class DefaultPhoneKeyClient: PhoneKeyCoreClient {
         self.endpoints = endpoints
         self.urlSession = urlSession
         self.authorize = authorize
-        self.keyManager = PhoneKeyManager(serviceName: keychainServiceName, provider: nil)
+        self.keyManager = PhoneKeyManager(serviceName: keychainServiceName, provider: Sha256CryptoProvider())
     }
 
     /// Sets the signed-in user and this device's stable id. Call before `initialize`, and again when the user changes.

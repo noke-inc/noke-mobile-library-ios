@@ -8,6 +8,7 @@
 
 import Foundation
 import CoreBluetooth
+import CommonCrypto
 import PhoneKeyCore
 
 //Here are all of the possible status messages you can get back
@@ -142,7 +143,9 @@ enum NokeDeviceSigningStatus: String {
     case lockJammed = "LOCK_JAMMED"
 }
 
-class DummyCryptoProvider: CryptoProvider {
+/// Provides real SHA-256 hashing (used to derive per-user/device P-256 keychain tags on iOS 12);
+/// Ed25519 operations are unsupported and not used by the P-256 path.
+class Sha256CryptoProvider: CryptoProvider {
     func generateEd25519Seed() throws -> Data {
         return Data()
     }
@@ -156,10 +159,10 @@ class DummyCryptoProvider: CryptoProvider {
     }
     
     func getHash(of data: Data) throws -> Data {
-        return Data()
+        var digest = [UInt8](repeating: 0, count: Int(CC_SHA256_DIGEST_LENGTH))
+        data.withUnsafeBytes { _ = CC_SHA256($0.baseAddress, CC_LONG(data.count), &digest) }
+        return Data(digest)
     }
-    
-    
 }
 
 public enum NokeDeviceSigningError: NokeDeviceOperationError {
@@ -478,7 +481,7 @@ public class NokeDevice: NSObject, NSCoding {
     /// Ion 2 characteristic handler - manages BLE operations
     var ion2CharacteristicHandler: Ion2CharacteristicHandler?
     
-    let phoneKeyManager = PhoneKeyManager(serviceName: "com.noke.noke-sdk-swift", provider: DummyCryptoProvider())
+    let phoneKeyManager = PhoneKeyManager(serviceName: "com.noke.noke-sdk-swift", provider: Sha256CryptoProvider())
     
     let hexAlphabet = "0123456789abcdef".unicodeScalars.map { $0 }
     
