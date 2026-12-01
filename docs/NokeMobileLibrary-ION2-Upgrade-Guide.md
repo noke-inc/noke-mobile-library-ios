@@ -58,6 +58,8 @@ Pass `endpoints:` only if your deployment uses different paths. If your backend 
 Pick one identifier for the device (for example a UUID stored in the keychain) and use **the same value** for provisioning and for every unlock. It is part of what the phone signs; if it changes, the existing key stops working. See `Ion2AccessProvider.stableDeviceId` in the demo.
 
 ### 3.3 Provision the phone key (once per user/device)
+If `setIdentity` is called with a different user or device while `initializeAsync()` is running, that call fails with `initializationFailed` and the key is not published; call `initializeAsync()` again for the new identity.
+
 ```swift
 let publicKey = try await PhoneKeyAccessService.shared.initializeAsync()
 let request = PhoneKeyInfoRequest(userId: userId, phoneUdid: deviceId, publicKey: publicKey)
@@ -78,7 +80,7 @@ let acl = try await PhoneKeyAccessService.shared.generateAclAsync(
 // Read from cache
 let cached = PhoneKeyFacade.shared.getACL(userId: userId, lockMac: mac)
 ```
-Check `acl.expiresAt > Date()` before using a cached ACL. When the signed-in user changes, call `PhoneKeyFacade.shared.clearAll(userId: previousUserId)`.
+Check `acl.expiresAt > Date()` before using a cached ACL; remove an expired one with `try PhoneKeyFacade.shared.deleteACL(userId: userId, lockMac: mac)` (the `acl:` argument is optional and unused). When the signed-in user changes, call `PhoneKeyFacade.shared.clearAll(userId: previousUserId)`.
 
 ### 3.5 Unlock an ION 2 lock
 1. Scan as usual (`setLibraryMode`, `setAPIKey`, `startScanForNokeDevices`).
