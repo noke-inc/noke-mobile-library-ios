@@ -150,14 +150,13 @@ public final class PhoneKeyFacade {
         print("[PhoneKeyManager] ACL saved for lock: \(lockMac)")
     }
     
-    /// Delete ACL to cache
+    /// Delete an ACL from the cache
     /// - Parameters:
     ///   - userId: User identifier
     ///   - lockMac: Lock MAC address
-    ///   - acl: ACL to save
-    public func deleteACL(userId: String, lockMac: String, acl: BulkPhoneKeyAcl) throws {
+    ///   - acl: Unused; retained for compatibility with existing callers.
+    public func deleteACL(userId: String, lockMac: String, acl: BulkPhoneKeyAcl? = nil) throws {
         try persistence.deleteACL(userId: userId, lockMac: lockMac)
-        print("[PhoneKeyManager] ACL: \(acl)")
         print("[PhoneKeyManager] ACL deleted for lock: \(lockMac)")
     }
     
