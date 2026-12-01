@@ -102,8 +102,13 @@ public final class DefaultPhoneKeyClient: PhoneKeyCoreClient {
                 let info = try self.keyManager.ensureP256Keys(userId: current.userId, deviceID: Data(current.deviceId.utf8))
                 let key = info.publicKeyRaw.base64EncodedString()
                 self.lock.lock()
-                self.publicKey = key
+                let isCurrent = self.identity?.userId == current.userId
+                    && self.identity?.deviceId == current.deviceId
+                if isCurrent { self.publicKey = key }
                 self.lock.unlock()
+                guard isCurrent else {
+                    return completion(.failure(NokeMobileLibraryError.initializationFailed(underlyingError: "Identity changed during initialization")))
+                }
                 completion(.success(key))
             } catch {
                 completion(.failure(NokeMobileLibraryError.initializationFailed(underlyingError: error.localizedDescription)))
