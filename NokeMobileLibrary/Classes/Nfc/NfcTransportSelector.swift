@@ -21,7 +21,8 @@ enum NfcChip: Equatable {
     }
 }
 
-enum NokeNfcTransport: Equatable {
+/// Which NFC chip the lock uses. `.auto` picks it from the tag's manufacturer code.
+public enum NokeNfcTransport: Equatable {
     case auto
     case st25dv
     case ntag5

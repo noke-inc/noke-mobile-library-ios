@@ -230,6 +230,8 @@ public class NokeDeviceManager: NSObject, CBCentralManagerDelegate, NokeDeviceDe
     private var isRetryScheduled = false
     private let centralQueue = DispatchQueue.main
     private var acls: [String: BulkPhoneKeyAcl] = [:]
+    /// Monotonic-clock reading taken when each ACL was stored. Lets NFC derive trusted time from the ACL's issuedAt.
+    private var aclMonotonicAnchors: [String: TimeInterval] = [:]
     public var onConnected: (() -> Void)?
     var timer: Timer!
     var isUnlockInProgress: Bool {
@@ -361,6 +363,11 @@ public class NokeDeviceManager: NSObject, CBCentralManagerDelegate, NokeDeviceDe
     
     public func addAclForNoke(mac: String, acl: BulkPhoneKeyAcl) {
         acls[mac] = acl
+        aclMonotonicAnchors[mac] = NfcMonotonicClock.now()
+    }
+
+    func aclMonotonicAnchor(forMac mac: String) -> TimeInterval? {
+        return devicesQueue.sync { aclMonotonicAnchors[mac] }
     }
     
     /**
