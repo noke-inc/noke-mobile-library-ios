@@ -81,7 +81,8 @@ public final class DefaultPhoneKeyPersistence: PhoneKeyPersistence {
     }
     
     public func saveACL(userId: String, lockMac: String, acl: BulkPhoneKeyAcl) throws {
-        if (try? getACL(userId: userId, lockMac: lockMac)) != nil {
+        // Keep the stored ACL only when it is at least as recent; an older one would carry outdated permissions or key.
+        if let existing = try? getACL(userId: userId, lockMac: lockMac), existing.issuedAt >= acl.issuedAt {
             return
         }
         try phoneKeyManager.saveBulkACL(userId: userId, mac: lockMac, acl)

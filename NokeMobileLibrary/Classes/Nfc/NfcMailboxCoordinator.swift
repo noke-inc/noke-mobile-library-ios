@@ -199,6 +199,7 @@ final class NfcMailboxCoordinator {
             let command = NfcCommand(action: .unlock, nonce: nonce, timestampUnix: timestamp)
             let signature = try signer.sign(commandPayload: command.serialize())
             let message = try NfcCommandMessage.build(command: command, signature: signature)
+            NfcLog.log("command timestamp=\(timestamp) (\(Date(timeIntervalSince1970: TimeInterval(timestamp)))) phone=\(Date()) nonce=\(nonce.map { String(format: "%02X", $0) }.joined())", cat: "Coordinator")
             NfcLog.log("writing signed command", cat: "Coordinator")
             io.putMessage(message) { [weak self] result in
                 guard let self = self else { return }

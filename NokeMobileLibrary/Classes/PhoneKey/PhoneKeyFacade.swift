@@ -150,6 +150,18 @@ public final class PhoneKeyFacade {
         print("[PhoneKeyManager] ACL saved for lock: \(lockMac)")
     }
     
+    /// Whether `acl` was issued for the key this device signs with. The phone key is embedded in the
+    /// ACL, so `false` means the key registered on the server is not the local one and the lock cannot verify
+    /// our signatures. `nil` when it can't be decided (missing key or unreadable ACL).
+    public func isLocalKeyEmbedded(in acl: BulkPhoneKeyAcl, userId: String, deviceId: String) -> Bool? {
+        guard let localKey = getPublicKey(userId: userId, deviceId: deviceId),
+              let keyData = Data(base64Encoded: localKey), keyData.count == 65,
+              let aclData = Data(base64Encoded: acl.aclBinary), !aclData.isEmpty else {
+            return nil
+        }
+        return aclData.range(of: keyData.dropFirst()) != nil
+    }
+
     /// Delete an ACL from the cache
     /// - Parameters:
     ///   - userId: User identifier
