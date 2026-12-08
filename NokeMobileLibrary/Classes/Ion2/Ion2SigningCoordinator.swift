@@ -10,18 +10,6 @@ import Foundation
 import CoreBluetooth
 import PhoneKeyCore
 
-/// Transport used by `Ion2SigningCoordinator` to move signing data to the lock.
-/// BLE (`Ion2CharacteristicHandler`) is the current implementation; other transports (e.g. NFC mailbox) can conform.
-protocol Ion2SigningTransport: AnyObject {
-    func writeTime(_ data: Data)
-    func writeAcl(_ data: Data)
-    func writeAclSignature(_ data: Data)
-    func writeCommand(_ data: Data)
-    func writeCommandSignature(_ data: Data)
-    func readStatus()
-    func readCommandId()
-}
-
 /// Coordinator for Ion 2 signing-based unlock flow.
 ///
 /// **TIDY Principles:**
@@ -79,7 +67,7 @@ internal final class Ion2SigningCoordinator {
     
     // MARK: - Dependencies
     
-    private let characteristicHandler: Ion2SigningTransport
+    private let characteristicHandler: Ion2CharacteristicHandler
     private let phoneKeyManager: PhoneKeyManager
     
     // MARK: - Current Operation Data
@@ -100,7 +88,7 @@ internal final class Ion2SigningCoordinator {
     
     // MARK: - Initialization
     
-    init(characteristicHandler: Ion2SigningTransport, phoneKeyManager: PhoneKeyManager) {
+    init(characteristicHandler: Ion2CharacteristicHandler, phoneKeyManager: PhoneKeyManager) {
         self.characteristicHandler = characteristicHandler
         self.phoneKeyManager = phoneKeyManager
     }
