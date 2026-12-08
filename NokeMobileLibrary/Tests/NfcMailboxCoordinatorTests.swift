@@ -149,3 +149,16 @@ final class NfcMailboxCoordinatorTests: XCTestCase {
         XCTAssertEqual(NfcRetryPolicy.action(forAcl: .noKey), .terminal)
     }
 }
+
+final class NfcTransportSelectorTests: XCTestCase {
+    func testAutoDetectsByManufacturerCode() {
+        XCTAssertEqual(NokeNfcTransport.auto.resolve(manufacturerCode: 0x02), .st25dv)
+        XCTAssertEqual(NokeNfcTransport.auto.resolve(manufacturerCode: 0x04), .ntag5)
+        XCTAssertNil(NokeNfcTransport.auto.resolve(manufacturerCode: 0x7F))
+    }
+
+    func testForcedTransportOverridesDetection() {
+        XCTAssertEqual(NokeNfcTransport.ntag5.resolve(manufacturerCode: 0x02), .ntag5)
+        XCTAssertEqual(NokeNfcTransport.st25dv.resolve(manufacturerCode: 0x7F), .st25dv)
+    }
+}
