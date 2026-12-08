@@ -162,3 +162,28 @@ final class NfcTransportSelectorTests: XCTestCase {
         XCTAssertEqual(NokeNfcTransport.st25dv.resolve(manufacturerCode: 0x7F), .st25dv)
     }
 }
+
+final class NokeNfcTagParserTests: XCTestCase {
+    private func device(_ payload: [UInt8], type: String = "noke.com:device") -> NfcNdefRecord {
+        NfcNdefRecord(typeNameFormat: 0x04, type: Data(type.utf8), payload: Data(payload))
+    }
+
+    func testParsesBinaryDeviceRecord() {
+        let record = device([0x01, 0x33, 0x41, 0xAA, 0xBB, 0xCC, 0xDD, 0xEE, 0xFF])
+        XCTAssertEqual(NokeNfcTagParser.mac(from: [record]), "AA:BB:CC:DD:EE:FF")
+    }
+
+    func testIgnoresUnsupportedVersionAndShortPayload() {
+        XCTAssertNil(NokeNfcTagParser.mac(from: [device([0x02, 0x33, 0x41, 1, 2, 3, 4, 5, 6])]))
+        XCTAssertNil(NokeNfcTagParser.mac(from: [device([0x01, 0x33, 0x41, 1, 2])]))
+    }
+
+    func testFallsBackToTextPayload() {
+        let text = NfcNdefRecord(typeNameFormat: 0x01, type: Data("T".utf8), payload: Data("NOKEBB_AABBCCDDEEFF".utf8))
+        XCTAssertEqual(NokeNfcTagParser.mac(from: [text]), "AA:BB:CC:DD:EE:FF")
+    }
+
+    func testNoRecordsGivesNil() {
+        XCTAssertNil(NokeNfcTagParser.mac(from: []))
+    }
+}

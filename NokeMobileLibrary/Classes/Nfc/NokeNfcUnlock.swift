@@ -11,6 +11,7 @@ import Foundation
 public enum NokeNfcError: Error, CustomStringConvertible {
     case unsupportedTag
     case invalidMac(String)
+    case macNotResolved
     case notLoggedIn
     case aclNotAvailable(mac: String)
     case aclInvalid
@@ -23,6 +24,7 @@ public enum NokeNfcError: Error, CustomStringConvertible {
         switch self {
         case .unsupportedTag:             return "The tag is not a supported Infinite lock chip"
         case .invalidMac(let m):          return "Invalid lock MAC: \(m)"
+        case .macNotResolved:             return "The lock MAC could not be read from the tag"
         case .notLoggedIn:                return "No user is set on NokeDeviceManager (currentUserId)"
         case .aclNotAvailable(let m):     return "No ACL available for \(m)"
         case .aclInvalid:                 return "The stored ACL could not be decoded"
@@ -31,18 +33,6 @@ public enum NokeNfcError: Error, CustomStringConvertible {
         case .lockRefused(let c, let r):  return "The lock refused the unlock: \(r) (code 0x\(String(format: "%02X", c)))"
         case .transport(let m):           return m
         }
-    }
-}
-
-enum NokeNfcMac {
-    /// Accepts `AABBCCDDEEFF`, `AA:BB:..`, `AA-BB-..` or a `NOKExx_AABBCCDDEEFF` name. Returns `AA:BB:CC:DD:EE:FF`.
-    static func normalize(_ input: String) -> String? {
-        var cleaned = input.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
-        if let underscore = cleaned.lastIndex(of: "_") { cleaned = String(cleaned[cleaned.index(after: underscore)...]) }
-        cleaned = cleaned.replacingOccurrences(of: ":", with: "").replacingOccurrences(of: "-", with: "")
-        guard cleaned.range(of: "^[0-9A-F]{12}$", options: .regularExpression) != nil else { return nil }
-        let chars = Array(cleaned)
-        return stride(from: 0, to: 12, by: 2).map { String(chars[$0..<$0 + 2]) }.joined(separator: ":")
     }
 }
 
@@ -76,14 +66,36 @@ extension NokeDeviceManager {
     ///
     /// - Parameters:
     ///   - tag: The ISO15693 tag from the app's active `NFCTagReaderSession`.
-    ///   - mac: The lock MAC (any common format). It must have an ACL stored via `addAclForNoke`.
+    ///   - mac: The lock MAC (any common format). When nil, it is read from the tag's NDEF data.
+    ///     The lock must have an ACL stored via `addAclForNoke`.
     ///   - transport: Chip selection; `.auto` uses the tag's manufacturer code.
     ///   - completion: Called on the main queue.
     @available(iOS 13.0, *)
     public func unlockNfc(tag: NFCISO15693Tag,
-                          mac: String,
+                          mac: String? = nil,
                           transport: NokeNfcTransport = .auto,
                           completion: @escaping (Result<Void, NokeNfcError>) -> Void) {
+        if let mac = mac {
+            performNfcUnlock(tag: tag, mac: mac, transport: transport, completion: completion)
+            return
+        }
+        tag.readNDEF { message, _ in
+            let records = (message?.records ?? []).map {
+                NfcNdefRecord(typeNameFormat: $0.typeNameFormat.rawValue, type: $0.type, payload: $0.payload)
+            }
+            guard let resolved = NokeNfcTagParser.mac(from: records) else {
+                DispatchQueue.main.async { completion(.failure(.macNotResolved)) }
+                return
+            }
+            self.performNfcUnlock(tag: tag, mac: resolved, transport: transport, completion: completion)
+        }
+    }
+
+    @available(iOS 13.0, *)
+    private func performNfcUnlock(tag: NFCISO15693Tag,
+                                  mac: String,
+                                  transport: NokeNfcTransport,
+                                  completion: @escaping (Result<Void, NokeNfcError>) -> Void) {
         let finish: (Result<Void, NokeNfcError>) -> Void = { result in
             DispatchQueue.main.async { completion(result) }
         }

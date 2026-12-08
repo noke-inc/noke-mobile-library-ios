@@ -7,105 +7,107 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0581668AD33F74144C1998E514E7555E /* PhoneKeyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3805500AB870F8B5C54EF9FC11EAA84 /* PhoneKeyModels.swift */; };
-		07198EA02A66C6E340E937E505B749DE /* PhoneKeyFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02F0AB53A716ED44E5C7EB18051F31F4 /* PhoneKeyFacade.swift */; };
-		0DDE46B5BCBB9202A556DAEA6CB542F0 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E008890D4BCFEA643E3CCBD60518D15C /* Security.framework */; };
-		1020652F255FBCA52DD533734B2C79C9 /* PhoneKeyBulkAclRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84040877AAEAEDB2E1381D237B565E51 /* PhoneKeyBulkAclRequest.swift */; };
-		13571C4DDC442BAAFAE14D6AB9406E75 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E7BBAB107D0517204C50F395A29E006 /* KeychainHelper.swift */; };
-		183FA6D8F9EB372638936B679AE28FE8 /* NokeDevice+Encryption.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E769E1EBCDC9B83E226D892AE80667 /* NokeDevice+Encryption.swift */; };
-		23EF4E1E08439BD9C59409E1A8575A19 /* PhoneKeyCoreClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 985A613A84BFD18468A9B1269CC41D38 /* PhoneKeyCoreClient.swift */; };
-		27B3850A6081715443510CD06801ADD0 /* TI_aes_128.c in Sources */ = {isa = PBXBuildFile; fileRef = CFAC9FA39E90789223D0C05167F07439 /* TI_aes_128.c */; };
-		28A06BC703091DD82616B22EDAC53BDD /* NokeDevice+Signing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24DCAB25A1DC02040B62D30FBF13358B /* NokeDevice+Signing.swift */; };
-		2C29F89B6B509164AF3758D9DCE9DDE5 /* NfcLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D2BE6312A668B80D96E49DAEFFAE6AF /* NfcLog.swift */; };
-		2EDCC1D057B661C5B520D6D97DF0125E /* NfcAclMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C67D493D01864AD538A6D9841D7FE38 /* NfcAclMessage.swift */; };
-		36C6B66A4551B9DE1393F49691F72579 /* EncryptionUnlockStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01836502974693CB9E23F0CB5C4BE84A /* EncryptionUnlockStrategy.swift */; };
-		401E5EEB52E24A77CB30D85A7ED3D666 /* PhoneKeyInfoResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B2F22EBD084B06261F4559A2B543A9A /* PhoneKeyInfoResponse.swift */; };
-		428E1B6B66A8437405319BCACFD66BBA /* Ion2SigningCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44037D2BE6E67EA31C3FE4C48D51A904 /* Ion2SigningCoordinator.swift */; };
-		4E26A5A36F0425A6F9503F62E86BD372 /* NokeMobileLibraryError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1310F17AE5DBCD29FA7D519644E12A16 /* NokeMobileLibraryError.swift */; };
-		4F303E0788A2E1F483D2ED2DB54E7622 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9EDDD8ADEF63F1EC50A192C5FDAC048E /* Foundation.framework */; };
-		5006FD8075DA672582576742A15D720C /* NokeMobileLibrary.h in Headers */ = {isa = PBXBuildFile; fileRef = 9BE340DBA393EE1622108B3DE158E394 /* NokeMobileLibrary.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		518E8A44BDD2AA9817F0E40662005E48 /* TI_aes_128.h in Headers */ = {isa = PBXBuildFile; fileRef = B2C46A99D8DC4253C0577C325CBAE64B /* TI_aes_128.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		56A47354C602006F4B78C547330104DE /* SEError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B469A8B339ABEF7EF62B8CD642DC1F5C /* SEError.swift */; };
-		5A485325CF7FFE314AD1E66C4C6D081F /* NfcProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8DD75EABB2A05E1EBDFDB24CE817E2 /* NfcProtocol.swift */; };
-		5C92FD71EFCFECA76B726EDB17E5849C /* PhoneKeyCore-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E91AE0CBA97CA7E3D0CA90238144678 /* PhoneKeyCore-dummy.m */; };
-		5F60333049FD1C1783C3C1D9100B0D0B /* Ntag5MailboxTagIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75A8CB38085453656C626DBEFF5DE5D /* Ntag5MailboxTagIO.swift */; };
-		66F089F72229E62C83715C8511D480EE /* PhoneKeyCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67B6A813363E2546A42A81D5493A7FAC /* PhoneKeyCore.swift */; };
-		6E4A81AE4965368D1E2D6CA0B0AF48D7 /* NokePhoneKeyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E52D5D0EC2A28C0232F349D5C48EB677 /* NokePhoneKeyState.swift */; };
+		00EE66DAEA8029B1FBB1DE5315175931 /* PhoneKeyAccessService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA98A8C5842412ABC246D6B6C652A6E5 /* PhoneKeyAccessService.swift */; };
+		04E41428E8225B2595CFF805C0344075 /* PhoneKeyInfoResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B2F22EBD084B06261F4559A2B543A9A /* PhoneKeyInfoResponse.swift */; };
+		05108B8A10F35323E0F3DFAED3700FA3 /* PhoneKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95251DB7DF7C49D003C7A18D5EDB745 /* PhoneKey.swift */; };
+		062734957E0BF6999AF01C38D973DFA2 /* PhoneKeyCoreClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C30523F0A5BACD667AED8601EDF18E5A /* PhoneKeyCoreClient.swift */; };
+		0AA0A6B86DB7427B1F0D28FE62126D91 /* PhoneKeyAccessService+Refresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88FE4B5C1169D0D90C114CF98603D871 /* PhoneKeyAccessService+Refresh.swift */; };
+		10183CC7BC10C26F599CAFF6F0C267CC /* NfcSigning.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF5C37585E19C8C21602A6123A8513D3 /* NfcSigning.swift */; };
+		1639129AADC3FB7CDCFEE6B18E1DE60E /* PhoneKeyCore-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E91AE0CBA97CA7E3D0CA90238144678 /* PhoneKeyCore-dummy.m */; };
+		16EF91994942B3515E5CD844EF97C880 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E7BBAB107D0517204C50F395A29E006 /* KeychainHelper.swift */; };
+		25A347B03E1BA1ED9DFB335543DC276F /* PhoneKeyCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376656360278B52E68368ADFDC1D99C4 /* PhoneKeyCommand.swift */; };
+		2B0932D7BE2440A111FF7B16281B5B34 /* NokeNfcUnlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7D2427B5D931AB46F2BB8146D65FBFD /* NokeNfcUnlock.swift */; };
+		309F9CF73040236614DFD5BC892C0578 /* PhoneKeyPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4AD31158290E96C8B5BBA8D73A57F66 /* PhoneKeyPersistence.swift */; };
+		30FCCB228C910E6C7274635F15DC1D4E /* PhoneKeyCommandSigner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A1BAB2C6BA2AA1AA7D1822A6B4B4047 /* PhoneKeyCommandSigner.swift */; };
+		3459E249D3165595A1D53AD8C067E887 /* PhoneKeyFacade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C994B8E37CC2097897DD17167DE7796 /* PhoneKeyFacade.swift */; };
+		3984A2845B7DB579A4DDF6BAC99C3F1E /* NfcTransportSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B67F678D3B7E5C990A1EEDD49D454D4 /* NfcTransportSelector.swift */; };
+		398D7D4A2A81312B7884944146784D9A /* NokePhoneKeyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E52D5D0EC2A28C0232F349D5C48EB677 /* NokePhoneKeyState.swift */; };
+		3BA16D48F584794B26C6CDD765FB3BF2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9EDDD8ADEF63F1EC50A192C5FDAC048E /* Foundation.framework */; };
+		3EB3CAE1D8C14AF40F22F4960DFBF3A4 /* TI_aes_128.c in Sources */ = {isa = PBXBuildFile; fileRef = CFAC9FA39E90789223D0C05167F07439 /* TI_aes_128.c */; };
+		3F40F4AFEDA4D4724858763CF7D18A27 /* ST25DVMailbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 747AD06BA8AB067441D26095013EDF83 /* ST25DVMailbox.swift */; };
+		429F2C05850A80E2F008B016B8E47E8F /* NokeDefines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB39E3C8B3C5FBCF2433FFA1665D6BA /* NokeDefines.swift */; };
+		458CF76F28544367883BBDD568580779 /* Ntag5Mailbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 353549622241ED0BD573E0049776D0FF /* Ntag5Mailbox.swift */; };
+		4AAFD9389D21E510CDF50C49F75FE4BA /* NokeDevice+Signing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24DCAB25A1DC02040B62D30FBF13358B /* NokeDevice+Signing.swift */; };
+		4F98CD3342BAC9BC5FE52AF66819F48A /* EncryptionUnlockStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCE1819315811139AD14128B8143382F /* EncryptionUnlockStrategy.swift */; };
+		4FAD1B73D46C81A4C0436CB3FD9FD291 /* Encodable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06959474ADD7998358AA9ED4FF6C2774 /* Encodable.swift */; };
+		5ECEE279B81A0E2519BD49E11372121B /* NokeProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8796CB4FAEE3A99996887F1A8397ABF7 /* NokeProtocols.swift */; };
+		62E08C988CA5C891388B5F030A1757B5 /* NfcAclProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6EEB88FB9623865A42E00248B886598 /* NfcAclProvider.swift */; };
+		6454684F004660F98878E38E2DAB9208 /* NfcTrustedTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3319F4B89DA39A14890B0F87F70D07A /* NfcTrustedTime.swift */; };
+		6E2A911000FA0DBA00C6F6C104E7EBFA /* TI_aes_128.h in Headers */ = {isa = PBXBuildFile; fileRef = B2C46A99D8DC4253C0577C325CBAE64B /* TI_aes_128.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6E6009709FA5C8B08EEBD351996007EC /* NokeDevice+CBPeripheralDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEC6FEC86CDCD66AFED264F08AB4ADBF /* NokeDevice+CBPeripheralDelegate.swift */; };
 		70325472B42A8191641975B28B62ABC9 /* Pods-NokeMobileLibrary_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8A72712BF40EDEC1D5A0BD90F792E37A /* Pods-NokeMobileLibrary_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		7B7635C9659244A438D069CB15B5DCBF /* NfcCommandMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E719333806BAF42F0D0B7A724451E2E9 /* NfcCommandMessage.swift */; };
-		7E67453D694AE5D82EC5408D4B848C10 /* NokeDevice+CBPeripheralDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEC6FEC86CDCD66AFED264F08AB4ADBF /* NokeDevice+CBPeripheralDelegate.swift */; };
+		77562B7F0403451DF715F52F461FF3A4 /* NfcProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C680787EA55FC171E62CBECB604AB4A9 /* NfcProtocol.swift */; };
+		77661B41F1C42E6589BDA10CE6D8EF3B /* Ntag5MailboxTagIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDBEE5115127346FD3161930EA7A4938 /* Ntag5MailboxTagIO.swift */; };
+		7B280E304134BAB439497BD581DAFAA2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9EDDD8ADEF63F1EC50A192C5FDAC048E /* Foundation.framework */; };
+		7D7DED67184BB90F0FA246DC92016A73 /* NokeDeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10A02BA3DF3F93FB8370D7FB14ADB8C3 /* NokeDeviceManager.swift */; };
+		7DC357AAE4870E6F6F85DCAD7B538FC1 /* PhoneKeyAclRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7194349A9E107C9A90C62A9DB29E11B0 /* PhoneKeyAclRequest.swift */; };
 		7F2160854234DEB22C93769F0D729950 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9EDDD8ADEF63F1EC50A192C5FDAC048E /* Foundation.framework */; };
-		8B206B1FF7A60287F0C2FFA90EA91446 /* DefaultPhoneKeyClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9F6DE0D001631356AA98A8B045D88A /* DefaultPhoneKeyClient.swift */; };
-		9047B58429085F1837610AA1E994DA8B /* NfcResponseMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 447572BBDA23DE112223BA3E513BD9B0 /* NfcResponseMessage.swift */; };
+		7FDE798A0153E779DC1215A2B2E8ABAE /* PhoneKeyKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 1BDA4A1CE5229D8AAF3984722458505A /* PhoneKeyKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8058472D8C36BB8CDBAF319309F086BE /* NfcResponseMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5958AE148011B328C7B8C1D4B273363 /* NfcResponseMessage.swift */; };
+		833AB5C06A4387865FC158A10F459FEE /* SigningUnlockStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172AA2C4215A3D3C71DC3F6EAEDC1703 /* SigningUnlockStrategy.swift */; };
+		83BE04EFF1A88780A24E4B8A0D4AEC05 /* PhoneKeyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DC94A9518383DE12229452D4CF392D7 /* PhoneKeyModels.swift */; };
+		865E46A9BFCE39638263A04B0CB8BF1F /* PhoneKeyCore-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1EB8972BF67F2AE75C601B9E4B7736AE /* PhoneKeyCore-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		877202868E69C6D3082419134BADA12A /* PhoneKeyBulkAclRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84040877AAEAEDB2E1381D237B565E51 /* PhoneKeyBulkAclRequest.swift */; };
+		88F83079A808875DE52D36B2719A5280 /* NokeUnlockStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3437E1DED30BE4C9FF4EBC93FFDCA998 /* NokeUnlockStrategy.swift */; };
+		8C85E199292AED19FDC3B0E44AB0FE86 /* PhoneKeyCore-PhoneKeyCore in Resources */ = {isa = PBXBuildFile; fileRef = 28F1CA6FC4107250EB066B741105FC88 /* PhoneKeyCore-PhoneKeyCore */; };
 		90E26DD80B35FFEED5DF7E4E53D34688 /* Pods-NokeMobileLibrary_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = EAA9A6EBF5DEE70BF8001785D662E779 /* Pods-NokeMobileLibrary_Example-dummy.m */; };
-		9382EA2CAAD78CB28465BB6F1DB7BA3A /* PhoneKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95251DB7DF7C49D003C7A18D5EDB745 /* PhoneKey.swift */; };
-		954D54CA01B07C6ADDCF7B49C6C453A4 /* PhoneKeyAcl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701AF96C887166F8F4119410D74EBDFF /* PhoneKeyAcl.swift */; };
-		9563AC964705AF25C323679CDA8FB355 /* NfcTransportSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = A24714EA652159EA158A8052D3A283AA /* NfcTransportSelector.swift */; };
-		95E5A88D5F6AB6D59958692A1B345A8F /* NfcTrustedTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5697EA60D50E956F4ABE1D6DFD08044 /* NfcTrustedTime.swift */; };
-		96C2805B213E221AB2E9BB68A26FB8A2 /* NokeMobileLibrary-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C366B0457A6895FE5E1AC5FB175D1DE1 /* NokeMobileLibrary-dummy.m */; };
-		A47244FFBD4F9F3DE273E47EB889F655 /* NfcMailboxCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4063B4382291E45D2FFACB279B93AF /* NfcMailboxCoordinator.swift */; };
-		AB83907E45677A1AF3851B41AF3999DC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9EDDD8ADEF63F1EC50A192C5FDAC048E /* Foundation.framework */; };
-		AF09A9702D64FB34456D8F860DC3BD76 /* Encodable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06959474ADD7998358AA9ED4FF6C2774 /* Encodable.swift */; };
-		B5B7F0BB1A35FDEE72FC9306F3B075F8 /* NokeUnlockStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B295D71407CFBFF1DDBB5F5635268B1 /* NokeUnlockStrategy.swift */; };
-		BBBF52592440F36A54F49340E326466A /* NokeProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8F01E8F6699029E1A28A28210754E19 /* NokeProtocols.swift */; };
-		BDC3344ED14C2B40A04DCA5548AB45A6 /* NfcRetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7CA08294A0EBEFA6E2C1DD545B5E9CE /* NfcRetryPolicy.swift */; };
-		BF8F5A61CD28BF6CC6BF049E6B372AE9 /* PhoneKeyAclRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7194349A9E107C9A90C62A9DB29E11B0 /* PhoneKeyAclRequest.swift */; };
+		98DCFCD8F135AE27E1D76B7BC0D14EDC /* NokeDevice+Encryption.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19E769E1EBCDC9B83E226D892AE80667 /* NokeDevice+Encryption.swift */; };
+		9E65330E6D6EA1032F8F935C05977874 /* NokeMobileLibrary.h in Headers */ = {isa = PBXBuildFile; fileRef = 9BE340DBA393EE1622108B3DE158E394 /* NokeMobileLibrary.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A1CB369E94C20B52B263713B363442D7 /* NokeMobileLibrary-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C366B0457A6895FE5E1AC5FB175D1DE1 /* NokeMobileLibrary-dummy.m */; };
+		A2B244BAC0611E8427A1A6ABA5DD4391 /* SEError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B469A8B339ABEF7EF62B8CD642DC1F5C /* SEError.swift */; };
+		A2FEC837AD6D50AED7D974D9C08B263E /* NfcRetryPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2E38AF69BB8E6FAFB0E89C5184BE4A1 /* NfcRetryPolicy.swift */; };
+		ACB9CB5E8028F3A7CCB6FFFB248BD1BB /* NokeNfcTagParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 663E3FED74ADEB8FB677BE8CB36D6B1B /* NokeNfcTagParser.swift */; };
+		B304BE9541A9CDC748F2AC91E2220616 /* NfcAclMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186E5E60D89A7BFBCC63D58005495443 /* NfcAclMessage.swift */; };
+		B8A218E70113EB0F7CD25C7602261905 /* NokeDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 565308F3D0F9CC1F93FA68D30CFF5450 /* NokeDevice.swift */; };
+		B99B1FB93A21CB73A8D7008F6759AAE5 /* PhoneKeyCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67B6A813363E2546A42A81D5493A7FAC /* PhoneKeyCore.swift */; };
+		BDF9BF7807446A58CEAC36107D0C6783 /* MailboxTagIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 630974343FBBBD05C8DF74DCF797D0DA /* MailboxTagIO.swift */; };
+		BF72338B7A25B931DDCFEF7CA348FF42 /* Ion2CharacteristicHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28EBF5E55556972C24FDDB9336CA27A4 /* Ion2CharacteristicHandler.swift */; };
 		C0EED2391D81B2892DA5B8EF2430498A /* Pods-NokeMobileLibrary_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E45DF4A848F3C52FE794F286CCC34A64 /* Pods-NokeMobileLibrary_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		C4F2FE91929E45ECAEF4422312D3830E /* ST25DVMailbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 860077B39F58E8E7A1924137695FAA49 /* ST25DVMailbox.swift */; };
-		C556DB9A0849B6C5D32E04A742D68300 /* NokeDeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 083838FD58666A44C9781D810B1BD202 /* NokeDeviceManager.swift */; };
-		C5BC5DD657F833E5D9BB45C9F737962A /* MailboxTagIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B4339594E74CD1B76986D0D2676FED /* MailboxTagIO.swift */; };
-		C8BCE0F5E7C1A6EEA9419551857935D7 /* PhoneKeyKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 1BDA4A1CE5229D8AAF3984722458505A /* PhoneKeyKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		CB271E11851B4828D59872374C7B3D89 /* Ntag5Mailbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD93AF9D5932FCF1ED37535D7F7704A /* Ntag5Mailbox.swift */; };
-		CEE1C3C3BDAB050E09FA581BE4E60EED /* PhoneKeyCore-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1EB8972BF67F2AE75C601B9E4B7736AE /* PhoneKeyCore-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		CF697B5BEE483EA2C97AAD2AD2570488 /* NfcAclProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F73A63197C3C2BDCF538C732AB39330 /* NfcAclProvider.swift */; };
-		D02C097E707CC673649019EBBD4755B1 /* PhoneKeyCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376656360278B52E68368ADFDC1D99C4 /* PhoneKeyCommand.swift */; };
-		D6C36DB6C103AFD1E16A9B1C7112BDAD /* PhoneKeyPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72992F85CA133F23D0176A5D146BB433 /* PhoneKeyPersistence.swift */; };
-		D97577CD8D8CFC5F4758550C369D5A91 /* PhoneKeyAccessService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D16D7C36432B1F411C2C356979752809 /* PhoneKeyAccessService.swift */; };
-		E076933B55F7B8987C44D764A0831990 /* SigningUnlockStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CD91E8034C13443EC375F4D4F76AF54 /* SigningUnlockStrategy.swift */; };
+		D27D3D08A15236B5E63CAE5852E4CA07 /* PhoneKeyAcl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701AF96C887166F8F4119410D74EBDFF /* PhoneKeyAcl.swift */; };
+		D2AFC2D50B52DEB01426C24A1C216632 /* NfcMailboxCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47B6CE91D00C453A85A321ED13151F95 /* NfcMailboxCoordinator.swift */; };
+		D334AEE122E41096077F994C052AFC82 /* NfcCommandMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E9254328657CA969D3E1D4A4EA3228 /* NfcCommandMessage.swift */; };
+		DC5F76AB6A57A362C0ADE2C4F5FDEA64 /* NokeLibraryApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2FC5D37CA517B3EBD988D08E7C7CFC5 /* NokeLibraryApiClient.swift */; };
+		DD9C2E4B1D2BD604BD7805D68B3EFBF2 /* DefaultPhoneKeyClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1EF491D949F743842576DC574FD65D /* DefaultPhoneKeyClient.swift */; };
 		E3AD00B2D4148E0C17FDAB54D4114530 /* Pods-NokeMobileLibrary_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0464689D9F51DFC3C5902CE39F23658A /* Pods-NokeMobileLibrary_Tests-dummy.m */; };
-		E53A37BDB5CA5450EB4D1F618378DA8E /* ST25DVMailboxTagIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E4FD1512CA254B9ADE9EFDDECC39CD /* ST25DVMailboxTagIO.swift */; };
-		E74C36EC4D2C8542E7A7BED0E0FB1747 /* NokeLibraryApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 540D536889609703F2B54F4325C2E6CF /* NokeLibraryApiClient.swift */; };
-		E837F3672DD2AD39BCB7967F70D87B36 /* NfcSigning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2322BBA6ECE677C94C84EE5674CC5FDD /* NfcSigning.swift */; };
-		E8AF6F94344701F7EC5D44D4FFD0E64F /* PhoneKeyCommandSigner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6CC37E545FF097E65D47F90DA026553 /* PhoneKeyCommandSigner.swift */; };
-		EF84DC353CA2B468BCA8FAF6E1232220 /* PhoneKeyInfoRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 456AECD2C9C58F64201B5A63638BCBAC /* PhoneKeyInfoRequest.swift */; };
-		F08037F1C33F9F1BC64E99D9C9DDBE54 /* Ion2CharacteristicHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610595BE03CDB507D762BAF928879C6F /* Ion2CharacteristicHandler.swift */; };
+		E6AF9F9801821BFD155C5791566A1FCD /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E008890D4BCFEA643E3CCBD60518D15C /* Security.framework */; };
+		EA467FAA0B4953D52C3AAA384BBE9D24 /* PhoneKeyInfoRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 456AECD2C9C58F64201B5A63638BCBAC /* PhoneKeyInfoRequest.swift */; };
+		F0CBD42BF2E7E3BC904CF52F21EA6D8B /* ST25DVMailboxTagIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9151A26AFA9C6EB3578DC56A01F53E72 /* ST25DVMailboxTagIO.swift */; };
+		F15B2DFA9024EF22B8D5A71A6A13A9EF /* NfcLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE39DE967510BBA322019A6D4ED01AA /* NfcLog.swift */; };
 		F2AD0E749274E4EB10E4185B420CA2D4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9EDDD8ADEF63F1EC50A192C5FDAC048E /* Foundation.framework */; };
-		F6229E710BAA5D76EBD478DDAB3CBDFB /* NokeNfcUnlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84CE7C9E5D261F1DD95C0EEB19CCAAAF /* NokeNfcUnlock.swift */; };
-		F7935CA7EE9F0728910970B47DA0AF66 /* NokeDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = E546CFEF0275F8FB586CC3A73BCC2C3E /* NokeDevice.swift */; };
-		FDECCB0E2E89FDB00DEF6D39531A2D01 /* PhoneKeyCore-PhoneKeyCore in Resources */ = {isa = PBXBuildFile; fileRef = 28F1CA6FC4107250EB066B741105FC88 /* PhoneKeyCore-PhoneKeyCore */; };
-		FFDF53B782374AD46079940BD91D0D09 /* NokeDefines.swift in Sources */ = {isa = PBXBuildFile; fileRef = E89062AD0EDD0B597A802D2084E76136 /* NokeDefines.swift */; };
+		F51D25345C41EA59711D70C9EE0D23A0 /* Ion2SigningCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BEC1A11C8236AC7B3121864BCF630C4 /* Ion2SigningCoordinator.swift */; };
+		F611B49F21157C8A682453CDEC9907D1 /* NokeMobileLibraryError.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB74E791A5E191693A8C99FC428FB0B1 /* NokeMobileLibraryError.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		173A45FBCFBA0A1BC897A969D3890D4C /* PBXContainerItemProxy */ = {
+		0F26224C23302E40ADA7422C90360E75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 74C225F820BC2DA4D75303BCA002940C;
+			remoteInfo = PhoneKeyCore;
+		};
+		36F0228AB72168C39EC2FD3921B46FA5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = EB54DE6543B91371775BF8FBC346F8FD;
 			remoteInfo = "PhoneKeyCore-PhoneKeyCore";
 		};
-		5621F9A058E855803AA5182B5843B33B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 74C225F820BC2DA4D75303BCA002940C;
-			remoteInfo = PhoneKeyCore;
-		};
-		9698E76E0136E51A2ADBD2127FF8DC76 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 74C225F820BC2DA4D75303BCA002940C;
-			remoteInfo = PhoneKeyCore;
-		};
-		A6315314CE52DF7C120B21087B3867E9 /* PBXContainerItemProxy */ = {
+		D52BC20E0BE66A0107F6DB78B6D8833D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = E87DAD844D91790BD9F4CC13064DF41B;
 			remoteInfo = "Pods-NokeMobileLibrary_Example";
 		};
-		CBB632146F66F17A71BDC76FDDB2438F /* PBXContainerItemProxy */ = {
+		D68ECE71EB48F45F62AF005E843E400F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 74C225F820BC2DA4D75303BCA002940C;
+			remoteInfo = PhoneKeyCore;
+		};
+		E1EED6F326E097710AE10FC16B99E2E1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -115,63 +117,65 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		01836502974693CB9E23F0CB5C4BE84A /* EncryptionUnlockStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EncryptionUnlockStrategy.swift; sourceTree = "<group>"; };
-		02F0AB53A716ED44E5C7EB18051F31F4 /* PhoneKeyFacade.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyFacade.swift; sourceTree = "<group>"; };
 		0464689D9F51DFC3C5902CE39F23658A /* Pods-NokeMobileLibrary_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-NokeMobileLibrary_Tests-dummy.m"; sourceTree = "<group>"; };
 		06959474ADD7998358AA9ED4FF6C2774 /* Encodable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Encodable.swift; path = PhoneKeyCore/Extensions/Encodable.swift; sourceTree = "<group>"; };
-		083838FD58666A44C9781D810B1BD202 /* NokeDeviceManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeDeviceManager.swift; sourceTree = "<group>"; };
 		0B203469D661CC2A121B10812D155589 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
-		0D2BE6312A668B80D96E49DAEFFAE6AF /* NfcLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcLog.swift; sourceTree = "<group>"; };
 		0F8F2D6CB6350B21408763F052CE5A8C /* Pods-NokeMobileLibrary_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-NokeMobileLibrary_Tests"; path = Pods_NokeMobileLibrary_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		1310F17AE5DBCD29FA7D519644E12A16 /* NokeMobileLibraryError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeMobileLibraryError.swift; sourceTree = "<group>"; };
+		10A02BA3DF3F93FB8370D7FB14ADB8C3 /* NokeDeviceManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeDeviceManager.swift; sourceTree = "<group>"; };
+		172AA2C4215A3D3C71DC3F6EAEDC1703 /* SigningUnlockStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SigningUnlockStrategy.swift; sourceTree = "<group>"; };
+		186E5E60D89A7BFBCC63D58005495443 /* NfcAclMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcAclMessage.swift; sourceTree = "<group>"; };
 		18BECB744F23A5F931B7ACC44F717D8F /* Pods-NokeMobileLibrary_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-NokeMobileLibrary_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		19E769E1EBCDC9B83E226D892AE80667 /* NokeDevice+Encryption.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "NokeDevice+Encryption.swift"; sourceTree = "<group>"; };
 		1A754C283B34DFC92B3170F41884A35D /* Pods-NokeMobileLibrary_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-NokeMobileLibrary_Tests-Info.plist"; sourceTree = "<group>"; };
 		1BDA4A1CE5229D8AAF3984722458505A /* PhoneKeyKit.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = PhoneKeyKit.h; path = PhoneKeyCore/PhoneKeyKit.h; sourceTree = "<group>"; };
+		1DC94A9518383DE12229452D4CF392D7 /* PhoneKeyModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyModels.swift; sourceTree = "<group>"; };
 		1EB8972BF67F2AE75C601B9E4B7736AE /* PhoneKeyCore-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PhoneKeyCore-umbrella.h"; sourceTree = "<group>"; };
 		1EF9B77509F8C38F67209CD3E7AC8FBD /* NokeMobileLibrary.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NokeMobileLibrary.debug.xcconfig; sourceTree = "<group>"; };
-		2322BBA6ECE677C94C84EE5674CC5FDD /* NfcSigning.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcSigning.swift; sourceTree = "<group>"; };
 		2351DE3B412A04741DBC3F24A701315F /* PhoneKeyCore-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "PhoneKeyCore-Info.plist"; sourceTree = "<group>"; };
 		24DCAB25A1DC02040B62D30FBF13358B /* NokeDevice+Signing.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "NokeDevice+Signing.swift"; sourceTree = "<group>"; };
 		2560D8AED1064CE29B6A7172E6E149A6 /* NokeMobileLibrary */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = NokeMobileLibrary; path = NokeMobileLibrary.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		28EBF5E55556972C24FDDB9336CA27A4 /* Ion2CharacteristicHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ion2CharacteristicHandler.swift; sourceTree = "<group>"; };
 		28F1CA6FC4107250EB066B741105FC88 /* PhoneKeyCore-PhoneKeyCore */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "PhoneKeyCore-PhoneKeyCore"; path = PhoneKeyCore.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B2F22EBD084B06261F4559A2B543A9A /* PhoneKeyInfoResponse.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKeyInfoResponse.swift; path = PhoneKeyCore/Models/Response/PhoneKeyInfoResponse.swift; sourceTree = "<group>"; };
-		2C9F6DE0D001631356AA98A8B045D88A /* DefaultPhoneKeyClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DefaultPhoneKeyClient.swift; sourceTree = "<group>"; };
-		2CD91E8034C13443EC375F4D4F76AF54 /* SigningUnlockStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SigningUnlockStrategy.swift; sourceTree = "<group>"; };
 		2E7BBAB107D0517204C50F395A29E006 /* KeychainHelper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeychainHelper.swift; path = PhoneKeyCore/Utils/KeychainHelper.swift; sourceTree = "<group>"; };
 		3373ED5BBEBD1934D1E47AE366F28A6B /* NokeMobileLibrary-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NokeMobileLibrary-prefix.pch"; sourceTree = "<group>"; };
-		33B4339594E74CD1B76986D0D2676FED /* MailboxTagIO.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MailboxTagIO.swift; sourceTree = "<group>"; };
+		3437E1DED30BE4C9FF4EBC93FFDCA998 /* NokeUnlockStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeUnlockStrategy.swift; sourceTree = "<group>"; };
+		353549622241ED0BD573E0049776D0FF /* Ntag5Mailbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ntag5Mailbox.swift; sourceTree = "<group>"; };
 		376656360278B52E68368ADFDC1D99C4 /* PhoneKeyCommand.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKeyCommand.swift; path = PhoneKeyCore/Models/PhoneKeyCommand.swift; sourceTree = "<group>"; };
-		44037D2BE6E67EA31C3FE4C48D51A904 /* Ion2SigningCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ion2SigningCoordinator.swift; sourceTree = "<group>"; };
-		447572BBDA23DE112223BA3E513BD9B0 /* NfcResponseMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcResponseMessage.swift; sourceTree = "<group>"; };
 		456AECD2C9C58F64201B5A63638BCBAC /* PhoneKeyInfoRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKeyInfoRequest.swift; path = PhoneKeyCore/Models/Request/PhoneKeyInfoRequest.swift; sourceTree = "<group>"; };
+		47B6CE91D00C453A85A321ED13151F95 /* NfcMailboxCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcMailboxCoordinator.swift; sourceTree = "<group>"; };
 		499B54519805B634C83C0F99FAF62168 /* Pods-NokeMobileLibrary_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-NokeMobileLibrary_Tests.debug.xcconfig"; sourceTree = "<group>"; };
 		49B32B4F537E5425F2FD80633319BFA1 /* Pods-NokeMobileLibrary_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-NokeMobileLibrary_Tests.modulemap"; sourceTree = "<group>"; };
+		4A1BAB2C6BA2AA1AA7D1822A6B4B4047 /* PhoneKeyCommandSigner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyCommandSigner.swift; sourceTree = "<group>"; };
 		4ADD7A39C673D105FABCEFA7A79A89B7 /* Pods-NokeMobileLibrary_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-NokeMobileLibrary_Example-Info.plist"; sourceTree = "<group>"; };
-		540D536889609703F2B54F4325C2E6CF /* NokeLibraryApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeLibraryApiClient.swift; sourceTree = "<group>"; };
+		50E9254328657CA969D3E1D4A4EA3228 /* NfcCommandMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcCommandMessage.swift; sourceTree = "<group>"; };
+		565308F3D0F9CC1F93FA68D30CFF5450 /* NokeDevice.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeDevice.swift; sourceTree = "<group>"; };
 		57360D60BE20C6359548032494CB8C0F /* NokeMobileLibrary.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = NokeMobileLibrary.modulemap; sourceTree = "<group>"; };
 		5C0F808A533B80EE95FA6B9356DB6BB2 /* NokeMobileLibrary-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "NokeMobileLibrary-Info.plist"; sourceTree = "<group>"; };
-		5C67D493D01864AD538A6D9841D7FE38 /* NfcAclMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcAclMessage.swift; sourceTree = "<group>"; };
-		610595BE03CDB507D762BAF928879C6F /* Ion2CharacteristicHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ion2CharacteristicHandler.swift; sourceTree = "<group>"; };
+		630974343FBBBD05C8DF74DCF797D0DA /* MailboxTagIO.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MailboxTagIO.swift; sourceTree = "<group>"; };
 		64324D56A800C12D343E4D642BEDBC88 /* Pods-NokeMobileLibrary_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-NokeMobileLibrary_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		663E3FED74ADEB8FB677BE8CB36D6B1B /* NokeNfcTagParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeNfcTagParser.swift; sourceTree = "<group>"; };
 		67B6A813363E2546A42A81D5493A7FAC /* PhoneKeyCore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKeyCore.swift; path = PhoneKeyCore/PhoneKeyCore.swift; sourceTree = "<group>"; };
 		6C98E1B5566263BDCFC938CC952F1BF7 /* PhoneKeyCore.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PhoneKeyCore.debug.xcconfig; sourceTree = "<group>"; };
 		6E91AE0CBA97CA7E3D0CA90238144678 /* PhoneKeyCore-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "PhoneKeyCore-dummy.m"; sourceTree = "<group>"; };
+		6FB39E3C8B3C5FBCF2433FFA1665D6BA /* NokeDefines.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeDefines.swift; sourceTree = "<group>"; };
 		701AF96C887166F8F4119410D74EBDFF /* PhoneKeyAcl.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKeyAcl.swift; path = PhoneKeyCore/Models/Response/PhoneKeyAcl.swift; sourceTree = "<group>"; };
-		70E4FD1512CA254B9ADE9EFDDECC39CD /* ST25DVMailboxTagIO.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ST25DVMailboxTagIO.swift; sourceTree = "<group>"; };
 		7189A6F64D3BA7FAFD6725C80A65E2D1 /* Pods-NokeMobileLibrary_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-NokeMobileLibrary_Example-frameworks.sh"; sourceTree = "<group>"; };
 		7194349A9E107C9A90C62A9DB29E11B0 /* PhoneKeyAclRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKeyAclRequest.swift; path = PhoneKeyCore/Models/Request/PhoneKeyAclRequest.swift; sourceTree = "<group>"; };
 		71FF76F49189E745C490546F1929D572 /* NokeMobileLibrary.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NokeMobileLibrary.release.xcconfig; sourceTree = "<group>"; };
-		72992F85CA133F23D0176A5D146BB433 /* PhoneKeyPersistence.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyPersistence.swift; sourceTree = "<group>"; };
+		747AD06BA8AB067441D26095013EDF83 /* ST25DVMailbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ST25DVMailbox.swift; sourceTree = "<group>"; };
+		7C994B8E37CC2097897DD17167DE7796 /* PhoneKeyFacade.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyFacade.swift; sourceTree = "<group>"; };
+		7D1EF491D949F743842576DC574FD65D /* DefaultPhoneKeyClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DefaultPhoneKeyClient.swift; sourceTree = "<group>"; };
 		84040877AAEAEDB2E1381D237B565E51 /* PhoneKeyBulkAclRequest.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKeyBulkAclRequest.swift; path = PhoneKeyCore/Models/Request/PhoneKeyBulkAclRequest.swift; sourceTree = "<group>"; };
-		84CE7C9E5D261F1DD95C0EEB19CCAAAF /* NokeNfcUnlock.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeNfcUnlock.swift; sourceTree = "<group>"; };
-		860077B39F58E8E7A1924137695FAA49 /* ST25DVMailbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ST25DVMailbox.swift; sourceTree = "<group>"; };
+		8796CB4FAEE3A99996887F1A8397ABF7 /* NokeProtocols.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeProtocols.swift; sourceTree = "<group>"; };
+		88FE4B5C1169D0D90C114CF98603D871 /* PhoneKeyAccessService+Refresh.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "PhoneKeyAccessService+Refresh.swift"; sourceTree = "<group>"; };
 		8A72712BF40EDEC1D5A0BD90F792E37A /* Pods-NokeMobileLibrary_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-NokeMobileLibrary_Example-umbrella.h"; sourceTree = "<group>"; };
-		8B295D71407CFBFF1DDBB5F5635268B1 /* NokeUnlockStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeUnlockStrategy.swift; sourceTree = "<group>"; };
-		8E8DD75EABB2A05E1EBDFDB24CE817E2 /* NfcProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcProtocol.swift; sourceTree = "<group>"; };
+		8B67F678D3B7E5C990A1EEDD49D454D4 /* NfcTransportSelector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcTransportSelector.swift; sourceTree = "<group>"; };
+		8BE39DE967510BBA322019A6D4ED01AA /* NfcLog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcLog.swift; sourceTree = "<group>"; };
+		8BEC1A11C8236AC7B3121864BCF630C4 /* Ion2SigningCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ion2SigningCoordinator.swift; sourceTree = "<group>"; };
 		8EB76524E0CC69C522C6C61902CB5F92 /* Pods-NokeMobileLibrary_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-NokeMobileLibrary_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		8EE0BD7F5BB6E9B63D9E1968D920B954 /* PhoneKeyCore.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PhoneKeyCore.release.xcconfig; sourceTree = "<group>"; };
-		985A613A84BFD18468A9B1269CC41D38 /* PhoneKeyCoreClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyCoreClient.swift; sourceTree = "<group>"; };
+		9151A26AFA9C6EB3578DC56A01F53E72 /* ST25DVMailboxTagIO.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ST25DVMailboxTagIO.swift; sourceTree = "<group>"; };
 		988014EE7313C3B2631EFE553DFC7121 /* PhoneKeyCore.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = PhoneKeyCore.modulemap; sourceTree = "<group>"; };
 		9BD6CD8656503AF9A894FDBE0B9AF5C5 /* module.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; name = module.modulemap; path = NokeMobileLibrary/module.modulemap; sourceTree = "<group>"; };
 		9BDB09A83AA7501067002BE987115CD7 /* Pods-NokeMobileLibrary_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-NokeMobileLibrary_Tests.release.xcconfig"; sourceTree = "<group>"; };
@@ -179,43 +183,51 @@
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		9E151053178A1F70DBBFBB86CD7E7074 /* Pods-NokeMobileLibrary_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-NokeMobileLibrary_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
 		9EDDD8ADEF63F1EC50A192C5FDAC048E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		9F73A63197C3C2BDCF538C732AB39330 /* NfcAclProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcAclProvider.swift; sourceTree = "<group>"; };
-		A24714EA652159EA158A8052D3A283AA /* NfcTransportSelector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcTransportSelector.swift; sourceTree = "<group>"; };
 		A265B5683120A736BA47B0505C66C1D3 /* PhoneKeyCore-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PhoneKeyCore-prefix.pch"; sourceTree = "<group>"; };
-		A3805500AB870F8B5C54EF9FC11EAA84 /* PhoneKeyModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyModels.swift; sourceTree = "<group>"; };
+		A2E38AF69BB8E6FAFB0E89C5184BE4A1 /* NfcRetryPolicy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcRetryPolicy.swift; sourceTree = "<group>"; };
 		A49DC2A36693C4C8611869D6EFA43944 /* Pods-NokeMobileLibrary_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-NokeMobileLibrary_Example-acknowledgements.plist"; sourceTree = "<group>"; };
-		AC4063B4382291E45D2FFACB279B93AF /* NfcMailboxCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcMailboxCoordinator.swift; sourceTree = "<group>"; };
+		A4AD31158290E96C8B5BBA8D73A57F66 /* PhoneKeyPersistence.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyPersistence.swift; sourceTree = "<group>"; };
 		B2C46A99D8DC4253C0577C325CBAE64B /* TI_aes_128.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = TI_aes_128.h; sourceTree = "<group>"; };
 		B469A8B339ABEF7EF62B8CD642DC1F5C /* SEError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SEError.swift; path = PhoneKeyCore/Models/SEError.swift; sourceTree = "<group>"; };
-		B75A8CB38085453656C626DBEFF5DE5D /* Ntag5MailboxTagIO.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ntag5MailboxTagIO.swift; sourceTree = "<group>"; };
+		BA98A8C5842412ABC246D6B6C652A6E5 /* PhoneKeyAccessService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyAccessService.swift; sourceTree = "<group>"; };
 		BCA974A4FA78B63F1077A40487F51046 /* Pods-NokeMobileLibrary_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-NokeMobileLibrary_Example.release.xcconfig"; sourceTree = "<group>"; };
-		BCD93AF9D5932FCF1ED37535D7F7704A /* Ntag5Mailbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ntag5Mailbox.swift; sourceTree = "<group>"; };
+		BDBEE5115127346FD3161930EA7A4938 /* Ntag5MailboxTagIO.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Ntag5MailboxTagIO.swift; sourceTree = "<group>"; };
+		C30523F0A5BACD667AED8601EDF18E5A /* PhoneKeyCoreClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyCoreClient.swift; sourceTree = "<group>"; };
 		C366B0457A6895FE5E1AC5FB175D1DE1 /* NokeMobileLibrary-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "NokeMobileLibrary-dummy.m"; sourceTree = "<group>"; };
-		C5697EA60D50E956F4ABE1D6DFD08044 /* NfcTrustedTime.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcTrustedTime.swift; sourceTree = "<group>"; };
-		C6CC37E545FF097E65D47F90DA026553 /* PhoneKeyCommandSigner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyCommandSigner.swift; sourceTree = "<group>"; };
+		C680787EA55FC171E62CBECB604AB4A9 /* NfcProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcProtocol.swift; sourceTree = "<group>"; };
+		C6EEB88FB9623865A42E00248B886598 /* NfcAclProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcAclProvider.swift; sourceTree = "<group>"; };
+		C7D2427B5D931AB46F2BB8146D65FBFD /* NokeNfcUnlock.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeNfcUnlock.swift; sourceTree = "<group>"; };
 		C95251DB7DF7C49D003C7A18D5EDB745 /* PhoneKey.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhoneKey.swift; path = PhoneKeyCore/Models/PhoneKey.swift; sourceTree = "<group>"; };
 		CB1C011264BF80404300D89B03DB34CC /* NokeMobileLibrary.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = NokeMobileLibrary.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		CFAC9FA39E90789223D0C05167F07439 /* TI_aes_128.c */ = {isa = PBXFileReference; includeInIndex = 1; path = TI_aes_128.c; sourceTree = "<group>"; };
-		D16D7C36432B1F411C2C356979752809 /* PhoneKeyAccessService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhoneKeyAccessService.swift; sourceTree = "<group>"; };
 		D178A414C14C08E27D2ED95419CED138 /* NokeMobileLibrary-ION2-Upgrade-Guide.md */ = {isa = PBXFileReference; includeInIndex = 1; name = "NokeMobileLibrary-ION2-Upgrade-Guide.md"; path = "docs/NokeMobileLibrary-ION2-Upgrade-Guide.md"; sourceTree = "<group>"; };
-		D7CA08294A0EBEFA6E2C1DD545B5E9CE /* NfcRetryPolicy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcRetryPolicy.swift; sourceTree = "<group>"; };
+		D3319F4B89DA39A14890B0F87F70D07A /* NfcTrustedTime.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcTrustedTime.swift; sourceTree = "<group>"; };
+		DCE1819315811139AD14128B8143382F /* EncryptionUnlockStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EncryptionUnlockStrategy.swift; sourceTree = "<group>"; };
 		DE9FC3416CEDA2C2E9518DE42740C820 /* ResourceBundle-PhoneKeyCore-PhoneKeyCore-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-PhoneKeyCore-PhoneKeyCore-Info.plist"; sourceTree = "<group>"; };
 		E008890D4BCFEA643E3CCBD60518D15C /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Security.framework; sourceTree = DEVELOPER_DIR; };
 		E1C999EF405C0B590191D7E29916A3AD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
 		E45DF4A848F3C52FE794F286CCC34A64 /* Pods-NokeMobileLibrary_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-NokeMobileLibrary_Tests-umbrella.h"; sourceTree = "<group>"; };
 		E52D5D0EC2A28C0232F349D5C48EB677 /* NokePhoneKeyState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokePhoneKeyState.swift; sourceTree = "<group>"; };
-		E546CFEF0275F8FB586CC3A73BCC2C3E /* NokeDevice.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeDevice.swift; sourceTree = "<group>"; };
-		E719333806BAF42F0D0B7A724451E2E9 /* NfcCommandMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcCommandMessage.swift; sourceTree = "<group>"; };
-		E89062AD0EDD0B597A802D2084E76136 /* NokeDefines.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeDefines.swift; sourceTree = "<group>"; };
 		EAA9A6EBF5DEE70BF8001785D662E779 /* Pods-NokeMobileLibrary_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-NokeMobileLibrary_Example-dummy.m"; sourceTree = "<group>"; };
 		EEC6FEC86CDCD66AFED264F08AB4ADBF /* NokeDevice+CBPeripheralDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "NokeDevice+CBPeripheralDelegate.swift"; sourceTree = "<group>"; };
-		F8F01E8F6699029E1A28A28210754E19 /* NokeProtocols.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeProtocols.swift; sourceTree = "<group>"; };
+		EF5C37585E19C8C21602A6123A8513D3 /* NfcSigning.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcSigning.swift; sourceTree = "<group>"; };
+		F2FC5D37CA517B3EBD988D08E7C7CFC5 /* NokeLibraryApiClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeLibraryApiClient.swift; sourceTree = "<group>"; };
+		F5958AE148011B328C7B8C1D4B273363 /* NfcResponseMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NfcResponseMessage.swift; sourceTree = "<group>"; };
+		FB74E791A5E191693A8C99FC428FB0B1 /* NokeMobileLibraryError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NokeMobileLibraryError.swift; sourceTree = "<group>"; };
 		FB9993AF115185E0A58502090CE51A5A /* Pods-NokeMobileLibrary_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-NokeMobileLibrary_Example"; path = Pods_NokeMobileLibrary_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		FC98375B768E332FBB97B7A1439827E2 /* Pods-NokeMobileLibrary_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-NokeMobileLibrary_Example.modulemap"; sourceTree = "<group>"; };
 		FCE235816B18A33344F021C11677639A /* PhoneKeyCore */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = PhoneKeyCore; path = PhoneKeyCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		51A59CB5D978528DA18DD3D30B8CC454 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BA16D48F584794B26C6CDD765FB3BF2 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		52B0A039DAB08031E7C447235ED5F111 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -232,27 +244,19 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9E810223F793025A6B5288FFC668885E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4F303E0788A2E1F483D2ED2DB54E7622 /* Foundation.framework in Frameworks */,
-				0DDE46B5BCBB9202A556DAEA6CB542F0 /* Security.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BBF975D33C21F370577E65DD07B24ECA /* Frameworks */ = {
+		B2B063C41C7BED6530635BD26E81FEF6 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F326AC853FD61B8D1F5594FB4AC83FDD /* Frameworks */ = {
+		E7180FD4B0D57BCA6753D71B30C2EE92 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AB83907E45677A1AF3851B41AF3999DC /* Foundation.framework in Frameworks */,
+				7B280E304134BAB439497BD581DAFAA2 /* Foundation.framework in Frameworks */,
+				E6AF9F9801821BFD155C5791566A1FCD /* Security.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -301,12 +305,41 @@
 			path = NokeDevice;
 			sourceTree = "<group>";
 		};
+		14FE2F1D7AB52A74D582353D343415F6 /* UnlockStrategy */ = {
+			isa = PBXGroup;
+			children = (
+				DCE1819315811139AD14128B8143382F /* EncryptionUnlockStrategy.swift */,
+				3437E1DED30BE4C9FF4EBC93FFDCA998 /* NokeUnlockStrategy.swift */,
+				172AA2C4215A3D3C71DC3F6EAEDC1703 /* SigningUnlockStrategy.swift */,
+			);
+			name = UnlockStrategy;
+			path = UnlockStrategy;
+			sourceTree = "<group>";
+		};
 		1628BF05B4CAFDCC3549A101F5A10A17 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
 				AD82CC7F52F7C4B308E77FC8E3E4B361 /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		20875829EC659F3C344C9603EB34E90D /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				6FB39E3C8B3C5FBCF2433FFA1665D6BA /* NokeDefines.swift */,
+				565308F3D0F9CC1F93FA68D30CFF5450 /* NokeDevice.swift */,
+				10A02BA3DF3F93FB8370D7FB14ADB8C3 /* NokeDeviceManager.swift */,
+				F2FC5D37CA517B3EBD988D08E7C7CFC5 /* NokeLibraryApiClient.swift */,
+				4A1BAB2C6BA2AA1AA7D1822A6B4B4047 /* PhoneKeyCommandSigner.swift */,
+				AE53EE6F03F43B91ECDB88A8A0890342 /* Ion2 */,
+				437FDCC72AD90AFBB7D603B5D3A2FB18 /* Nfc */,
+				2F2584E7F2CDE4AEE09E3B4655F74410 /* PhoneKey */,
+				B53287AEFBF465414E0AD46CF2C2C25E /* Protocols */,
+				14FE2F1D7AB52A74D582353D343415F6 /* UnlockStrategy */,
+			);
+			name = Classes;
+			path = Classes;
 			sourceTree = "<group>";
 		};
 		28957AECA8967FDC69FC30FA9ED50CF0 /* NokePhoneKeyStateDelegate */ = {
@@ -327,6 +360,22 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
+		2F2584E7F2CDE4AEE09E3B4655F74410 /* PhoneKey */ = {
+			isa = PBXGroup;
+			children = (
+				7D1EF491D949F743842576DC574FD65D /* DefaultPhoneKeyClient.swift */,
+				FB74E791A5E191693A8C99FC428FB0B1 /* NokeMobileLibraryError.swift */,
+				BA98A8C5842412ABC246D6B6C652A6E5 /* PhoneKeyAccessService.swift */,
+				88FE4B5C1169D0D90C114CF98603D871 /* PhoneKeyAccessService+Refresh.swift */,
+				C30523F0A5BACD667AED8601EDF18E5A /* PhoneKeyCoreClient.swift */,
+				7C994B8E37CC2097897DD17167DE7796 /* PhoneKeyFacade.swift */,
+				1DC94A9518383DE12229452D4CF392D7 /* PhoneKeyModels.swift */,
+				A4AD31158290E96C8B5BBA8D73A57F66 /* PhoneKeyPersistence.swift */,
+			);
+			name = PhoneKey;
+			path = PhoneKey;
+			sourceTree = "<group>";
+		};
 		3DF018CD64112342A532FD429594DDBE /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
@@ -343,14 +392,30 @@
 			path = "../Target Support Files/PhoneKeyCore";
 			sourceTree = "<group>";
 		};
-		655B2F2193FA27F65212EFEC5A58E5F8 /* Ion2 */ = {
+		437FDCC72AD90AFBB7D603B5D3A2FB18 /* Nfc */ = {
 			isa = PBXGroup;
 			children = (
-				610595BE03CDB507D762BAF928879C6F /* Ion2CharacteristicHandler.swift */,
-				44037D2BE6E67EA31C3FE4C48D51A904 /* Ion2SigningCoordinator.swift */,
+				630974343FBBBD05C8DF74DCF797D0DA /* MailboxTagIO.swift */,
+				186E5E60D89A7BFBCC63D58005495443 /* NfcAclMessage.swift */,
+				C6EEB88FB9623865A42E00248B886598 /* NfcAclProvider.swift */,
+				50E9254328657CA969D3E1D4A4EA3228 /* NfcCommandMessage.swift */,
+				8BE39DE967510BBA322019A6D4ED01AA /* NfcLog.swift */,
+				47B6CE91D00C453A85A321ED13151F95 /* NfcMailboxCoordinator.swift */,
+				C680787EA55FC171E62CBECB604AB4A9 /* NfcProtocol.swift */,
+				F5958AE148011B328C7B8C1D4B273363 /* NfcResponseMessage.swift */,
+				A2E38AF69BB8E6FAFB0E89C5184BE4A1 /* NfcRetryPolicy.swift */,
+				EF5C37585E19C8C21602A6123A8513D3 /* NfcSigning.swift */,
+				8B67F678D3B7E5C990A1EEDD49D454D4 /* NfcTransportSelector.swift */,
+				D3319F4B89DA39A14890B0F87F70D07A /* NfcTrustedTime.swift */,
+				663E3FED74ADEB8FB677BE8CB36D6B1B /* NokeNfcTagParser.swift */,
+				C7D2427B5D931AB46F2BB8146D65FBFD /* NokeNfcUnlock.swift */,
+				353549622241ED0BD573E0049776D0FF /* Ntag5Mailbox.swift */,
+				BDBEE5115127346FD3161930EA7A4938 /* Ntag5MailboxTagIO.swift */,
+				747AD06BA8AB067441D26095013EDF83 /* ST25DVMailbox.swift */,
+				9151A26AFA9C6EB3578DC56A01F53E72 /* ST25DVMailboxTagIO.swift */,
 			);
-			name = Ion2;
-			path = Ion2;
+			name = Nfc;
+			path = Nfc;
 			sourceTree = "<group>";
 		};
 		67ECC6B34B831F78B97631B91BD25131 /* Pods-NokeMobileLibrary_Example */ = {
@@ -393,24 +458,6 @@
 			);
 			name = Signing;
 			path = Signing;
-			sourceTree = "<group>";
-		};
-		7CD02F03DE13CAE243F60C1243AA2BE5 /* Classes */ = {
-			isa = PBXGroup;
-			children = (
-				E89062AD0EDD0B597A802D2084E76136 /* NokeDefines.swift */,
-				E546CFEF0275F8FB586CC3A73BCC2C3E /* NokeDevice.swift */,
-				083838FD58666A44C9781D810B1BD202 /* NokeDeviceManager.swift */,
-				540D536889609703F2B54F4325C2E6CF /* NokeLibraryApiClient.swift */,
-				C6CC37E545FF097E65D47F90DA026553 /* PhoneKeyCommandSigner.swift */,
-				655B2F2193FA27F65212EFEC5A58E5F8 /* Ion2 */,
-				FC3C9A721017E73BB5EF6F43CD907FD7 /* Nfc */,
-				D9310DFFC007E63D9BE7A31BAC5F20D5 /* PhoneKey */,
-				C881A1935674961C3623916A79129571 /* Protocols */,
-				C0425D3752F242C17756A1E7892260C2 /* UnlockStrategy */,
-			);
-			name = Classes;
-			path = Classes;
 			sourceTree = "<group>";
 		};
 		8887CE8EDB5E9FD567159E334E13DD0C /* PhoneKeyCore */ = {
@@ -495,15 +542,23 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
-		C0425D3752F242C17756A1E7892260C2 /* UnlockStrategy */ = {
+		AE53EE6F03F43B91ECDB88A8A0890342 /* Ion2 */ = {
 			isa = PBXGroup;
 			children = (
-				01836502974693CB9E23F0CB5C4BE84A /* EncryptionUnlockStrategy.swift */,
-				8B295D71407CFBFF1DDBB5F5635268B1 /* NokeUnlockStrategy.swift */,
-				2CD91E8034C13443EC375F4D4F76AF54 /* SigningUnlockStrategy.swift */,
+				28EBF5E55556972C24FDDB9336CA27A4 /* Ion2CharacteristicHandler.swift */,
+				8BEC1A11C8236AC7B3121864BCF630C4 /* Ion2SigningCoordinator.swift */,
 			);
-			name = UnlockStrategy;
-			path = UnlockStrategy;
+			name = Ion2;
+			path = Ion2;
+			sourceTree = "<group>";
+		};
+		B53287AEFBF465414E0AD46CF2C2C25E /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				8796CB4FAEE3A99996887F1A8397ABF7 /* NokeProtocols.swift */,
+			);
+			name = Protocols;
+			path = Protocols;
 			sourceTree = "<group>";
 		};
 		C15C0EA6180D419AACB913903C345F11 /* NokeMobileLibrary */ = {
@@ -516,15 +571,6 @@
 			);
 			name = NokeMobileLibrary;
 			path = ../..;
-			sourceTree = "<group>";
-		};
-		C881A1935674961C3623916A79129571 /* Protocols */ = {
-			isa = PBXGroup;
-			children = (
-				F8F01E8F6699029E1A28A28210754E19 /* NokeProtocols.swift */,
-			);
-			name = Protocols;
-			path = Protocols;
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
@@ -547,21 +593,6 @@
 			name = "Development Pods";
 			sourceTree = "<group>";
 		};
-		D9310DFFC007E63D9BE7A31BAC5F20D5 /* PhoneKey */ = {
-			isa = PBXGroup;
-			children = (
-				2C9F6DE0D001631356AA98A8B045D88A /* DefaultPhoneKeyClient.swift */,
-				1310F17AE5DBCD29FA7D519644E12A16 /* NokeMobileLibraryError.swift */,
-				D16D7C36432B1F411C2C356979752809 /* PhoneKeyAccessService.swift */,
-				985A613A84BFD18468A9B1269CC41D38 /* PhoneKeyCoreClient.swift */,
-				02F0AB53A716ED44E5C7EB18051F31F4 /* PhoneKeyFacade.swift */,
-				A3805500AB870F8B5C54EF9FC11EAA84 /* PhoneKeyModels.swift */,
-				72992F85CA133F23D0176A5D146BB433 /* PhoneKeyPersistence.swift */,
-			);
-			name = PhoneKey;
-			path = PhoneKey;
-			sourceTree = "<group>";
-		};
 		DD7A716B8D6E4BC4C992BF3E9228F48C /* C */ = {
 			isa = PBXGroup;
 			children = (
@@ -577,35 +608,10 @@
 			children = (
 				9BE340DBA393EE1622108B3DE158E394 /* NokeMobileLibrary.h */,
 				DD7A716B8D6E4BC4C992BF3E9228F48C /* C */,
-				7CD02F03DE13CAE243F60C1243AA2BE5 /* Classes */,
+				20875829EC659F3C344C9603EB34E90D /* Classes */,
 			);
 			name = NokeMobileLibrary;
 			path = NokeMobileLibrary;
-			sourceTree = "<group>";
-		};
-		FC3C9A721017E73BB5EF6F43CD907FD7 /* Nfc */ = {
-			isa = PBXGroup;
-			children = (
-				33B4339594E74CD1B76986D0D2676FED /* MailboxTagIO.swift */,
-				5C67D493D01864AD538A6D9841D7FE38 /* NfcAclMessage.swift */,
-				9F73A63197C3C2BDCF538C732AB39330 /* NfcAclProvider.swift */,
-				E719333806BAF42F0D0B7A724451E2E9 /* NfcCommandMessage.swift */,
-				0D2BE6312A668B80D96E49DAEFFAE6AF /* NfcLog.swift */,
-				AC4063B4382291E45D2FFACB279B93AF /* NfcMailboxCoordinator.swift */,
-				8E8DD75EABB2A05E1EBDFDB24CE817E2 /* NfcProtocol.swift */,
-				447572BBDA23DE112223BA3E513BD9B0 /* NfcResponseMessage.swift */,
-				D7CA08294A0EBEFA6E2C1DD545B5E9CE /* NfcRetryPolicy.swift */,
-				2322BBA6ECE677C94C84EE5674CC5FDD /* NfcSigning.swift */,
-				A24714EA652159EA158A8052D3A283AA /* NfcTransportSelector.swift */,
-				C5697EA60D50E956F4ABE1D6DFD08044 /* NfcTrustedTime.swift */,
-				84CE7C9E5D261F1DD95C0EEB19CCAAAF /* NokeNfcUnlock.swift */,
-				BCD93AF9D5932FCF1ED37535D7F7704A /* Ntag5Mailbox.swift */,
-				B75A8CB38085453656C626DBEFF5DE5D /* Ntag5MailboxTagIO.swift */,
-				860077B39F58E8E7A1924137695FAA49 /* ST25DVMailbox.swift */,
-				70E4FD1512CA254B9ADE9EFDDECC39CD /* ST25DVMailboxTagIO.swift */,
-			);
-			name = Nfc;
-			path = Nfc;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -627,21 +633,21 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C370BC77E79A61C8A103944E40796FDC /* Headers */ = {
+		AEA343BEB64914082DA002B59BBAA14C /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CEE1C3C3BDAB050E09FA581BE4E60EED /* PhoneKeyCore-umbrella.h in Headers */,
-				C8BCE0F5E7C1A6EEA9419551857935D7 /* PhoneKeyKit.h in Headers */,
+				865E46A9BFCE39638263A04B0CB8BF1F /* PhoneKeyCore-umbrella.h in Headers */,
+				7FDE798A0153E779DC1215A2B2E8ABAE /* PhoneKeyKit.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		CB732C7F60C335941B06298E16902CD8 /* Headers */ = {
+		D9D9CF5FA5DB227CC92C2A0316DD77F4 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5006FD8075DA672582576742A15D720C /* NokeMobileLibrary.h in Headers */,
-				518E8A44BDD2AA9817F0E40662005E48 /* TI_aes_128.h in Headers */,
+				9E65330E6D6EA1032F8F935C05977874 /* NokeMobileLibrary.h in Headers */,
+				6E2A911000FA0DBA00C6F6C104E7EBFA /* TI_aes_128.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -660,7 +666,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				74881832B6B0F35EF11BCEA2161142E7 /* PBXTargetDependency */,
+				D30FDE618D88B4FF521C87032341CCF6 /* PBXTargetDependency */,
 			);
 			name = "Pods-NokeMobileLibrary_Tests";
 			productName = Pods_NokeMobileLibrary_Tests;
@@ -669,17 +675,17 @@
 		};
 		5368C314D14525BB8DF7D5B53B17D420 /* NokeMobileLibrary */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 84BD47074DB4405C8CEF14FC8F934996 /* Build configuration list for PBXNativeTarget "NokeMobileLibrary" */;
+			buildConfigurationList = BF846BD4CB7A7C010D9EF84A2E4740B1 /* Build configuration list for PBXNativeTarget "NokeMobileLibrary" */;
 			buildPhases = (
-				CB732C7F60C335941B06298E16902CD8 /* Headers */,
-				DE1D5FA29E575675DF406E1A9F1A59DA /* Sources */,
-				F326AC853FD61B8D1F5594FB4AC83FDD /* Frameworks */,
-				108C3E664CC2F0CAB6EC6814217825D5 /* Resources */,
+				D9D9CF5FA5DB227CC92C2A0316DD77F4 /* Headers */,
+				706283116DB80B5E8F846EA7E25BCD19 /* Sources */,
+				51A59CB5D978528DA18DD3D30B8CC454 /* Frameworks */,
+				ADA77291C4F8A42188FFE74FD6AD7FFE /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				44E79107544B1FC0E6C2646FE5D6512D /* PBXTargetDependency */,
+				5BC14B401B0C99368088995EF00F6C7A /* PBXTargetDependency */,
 			);
 			name = NokeMobileLibrary;
 			productName = NokeMobileLibrary;
@@ -688,17 +694,17 @@
 		};
 		74C225F820BC2DA4D75303BCA002940C /* PhoneKeyCore */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2CDC2B1C1EA75566BEF2289B01A3AEE0 /* Build configuration list for PBXNativeTarget "PhoneKeyCore" */;
+			buildConfigurationList = 7C0C666488F06FA788E7A552C58774CA /* Build configuration list for PBXNativeTarget "PhoneKeyCore" */;
 			buildPhases = (
-				C370BC77E79A61C8A103944E40796FDC /* Headers */,
-				AABE27C3432A0EAACC7BB180B6490411 /* Sources */,
-				9E810223F793025A6B5288FFC668885E /* Frameworks */,
-				B76084A852A397C9759C8904728E9285 /* Resources */,
+				AEA343BEB64914082DA002B59BBAA14C /* Headers */,
+				A23A2155877961C44DA17E6C4DB9E69A /* Sources */,
+				E7180FD4B0D57BCA6753D71B30C2EE92 /* Frameworks */,
+				8BFDD5DF4E16250890C59A74128C158C /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				F8653A251276BD857758995802C51E30 /* PBXTargetDependency */,
+				0437D2B23E2C48CC9C2BE5BA4340268B /* PBXTargetDependency */,
 			);
 			name = PhoneKeyCore;
 			productName = PhoneKeyCore;
@@ -717,8 +723,8 @@
 			buildRules = (
 			);
 			dependencies = (
-				B00EFD7C8773FCB73565F44656F6C95F /* PBXTargetDependency */,
-				02767C3831453409B63375FF80E30511 /* PBXTargetDependency */,
+				FD0EF3C94D4A847B4FC1FB5323DFBC3E /* PBXTargetDependency */,
+				2ED4FFE975D2A3B88504B5D6E9303C24 /* PBXTargetDependency */,
 			);
 			name = "Pods-NokeMobileLibrary_Example";
 			productName = Pods_NokeMobileLibrary_Example;
@@ -727,11 +733,11 @@
 		};
 		EB54DE6543B91371775BF8FBC346F8FD /* PhoneKeyCore-PhoneKeyCore */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 664DE45B21B79D674D8A2D24F45675D6 /* Build configuration list for PBXNativeTarget "PhoneKeyCore-PhoneKeyCore" */;
+			buildConfigurationList = 937FEF6551E17C7170C65BB3A8D40B76 /* Build configuration list for PBXNativeTarget "PhoneKeyCore-PhoneKeyCore" */;
 			buildPhases = (
-				60BD3C2F90F652F931F02A59BF8D0A0D /* Sources */,
-				BBF975D33C21F370577E65DD07B24ECA /* Frameworks */,
-				5F77EE4623B59E1A455150347D19206C /* Resources */,
+				CABD40385BFA0EAD04268B303536A1F4 /* Sources */,
+				B2B063C41C7BED6530635BD26E81FEF6 /* Frameworks */,
+				F81CC861E0B2D1CDB19A8900A5079FBD /* Resources */,
 			);
 			buildRules = (
 			);
@@ -776,13 +782,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		108C3E664CC2F0CAB6EC6814217825D5 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		5AC76B83AE729E0654AEDCEA3DC264F9 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -790,18 +789,18 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5F77EE4623B59E1A455150347D19206C /* Resources */ = {
+		8BFDD5DF4E16250890C59A74128C158C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8C85E199292AED19FDC3B0E44AB0FE86 /* PhoneKeyCore-PhoneKeyCore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B76084A852A397C9759C8904728E9285 /* Resources */ = {
+		ADA77291C4F8A42188FFE74FD6AD7FFE /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FDECCB0E2E89FDB00DEF6D39531A2D01 /* PhoneKeyCore-PhoneKeyCore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -812,13 +811,63 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F81CC861E0B2D1CDB19A8900A5079FBD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		60BD3C2F90F652F931F02A59BF8D0A0D /* Sources */ = {
+		706283116DB80B5E8F846EA7E25BCD19 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DD9C2E4B1D2BD604BD7805D68B3EFBF2 /* DefaultPhoneKeyClient.swift in Sources */,
+				4F98CD3342BAC9BC5FE52AF66819F48A /* EncryptionUnlockStrategy.swift in Sources */,
+				BF72338B7A25B931DDCFEF7CA348FF42 /* Ion2CharacteristicHandler.swift in Sources */,
+				F51D25345C41EA59711D70C9EE0D23A0 /* Ion2SigningCoordinator.swift in Sources */,
+				BDF9BF7807446A58CEAC36107D0C6783 /* MailboxTagIO.swift in Sources */,
+				B304BE9541A9CDC748F2AC91E2220616 /* NfcAclMessage.swift in Sources */,
+				62E08C988CA5C891388B5F030A1757B5 /* NfcAclProvider.swift in Sources */,
+				D334AEE122E41096077F994C052AFC82 /* NfcCommandMessage.swift in Sources */,
+				F15B2DFA9024EF22B8D5A71A6A13A9EF /* NfcLog.swift in Sources */,
+				D2AFC2D50B52DEB01426C24A1C216632 /* NfcMailboxCoordinator.swift in Sources */,
+				77562B7F0403451DF715F52F461FF3A4 /* NfcProtocol.swift in Sources */,
+				8058472D8C36BB8CDBAF319309F086BE /* NfcResponseMessage.swift in Sources */,
+				A2FEC837AD6D50AED7D974D9C08B263E /* NfcRetryPolicy.swift in Sources */,
+				10183CC7BC10C26F599CAFF6F0C267CC /* NfcSigning.swift in Sources */,
+				3984A2845B7DB579A4DDF6BAC99C3F1E /* NfcTransportSelector.swift in Sources */,
+				6454684F004660F98878E38E2DAB9208 /* NfcTrustedTime.swift in Sources */,
+				429F2C05850A80E2F008B016B8E47E8F /* NokeDefines.swift in Sources */,
+				B8A218E70113EB0F7CD25C7602261905 /* NokeDevice.swift in Sources */,
+				6E6009709FA5C8B08EEBD351996007EC /* NokeDevice+CBPeripheralDelegate.swift in Sources */,
+				98DCFCD8F135AE27E1D76B7BC0D14EDC /* NokeDevice+Encryption.swift in Sources */,
+				4AAFD9389D21E510CDF50C49F75FE4BA /* NokeDevice+Signing.swift in Sources */,
+				7D7DED67184BB90F0FA246DC92016A73 /* NokeDeviceManager.swift in Sources */,
+				DC5F76AB6A57A362C0ADE2C4F5FDEA64 /* NokeLibraryApiClient.swift in Sources */,
+				A1CB369E94C20B52B263713B363442D7 /* NokeMobileLibrary-dummy.m in Sources */,
+				F611B49F21157C8A682453CDEC9907D1 /* NokeMobileLibraryError.swift in Sources */,
+				ACB9CB5E8028F3A7CCB6FFFB248BD1BB /* NokeNfcTagParser.swift in Sources */,
+				2B0932D7BE2440A111FF7B16281B5B34 /* NokeNfcUnlock.swift in Sources */,
+				398D7D4A2A81312B7884944146784D9A /* NokePhoneKeyState.swift in Sources */,
+				5ECEE279B81A0E2519BD49E11372121B /* NokeProtocols.swift in Sources */,
+				88F83079A808875DE52D36B2719A5280 /* NokeUnlockStrategy.swift in Sources */,
+				458CF76F28544367883BBDD568580779 /* Ntag5Mailbox.swift in Sources */,
+				77661B41F1C42E6589BDA10CE6D8EF3B /* Ntag5MailboxTagIO.swift in Sources */,
+				00EE66DAEA8029B1FBB1DE5315175931 /* PhoneKeyAccessService.swift in Sources */,
+				0AA0A6B86DB7427B1F0D28FE62126D91 /* PhoneKeyAccessService+Refresh.swift in Sources */,
+				30FCCB228C910E6C7274635F15DC1D4E /* PhoneKeyCommandSigner.swift in Sources */,
+				062734957E0BF6999AF01C38D973DFA2 /* PhoneKeyCoreClient.swift in Sources */,
+				3459E249D3165595A1D53AD8C067E887 /* PhoneKeyFacade.swift in Sources */,
+				83BE04EFF1A88780A24E4B8A0D4AEC05 /* PhoneKeyModels.swift in Sources */,
+				309F9CF73040236614DFD5BC892C0578 /* PhoneKeyPersistence.swift in Sources */,
+				833AB5C06A4387865FC158A10F459FEE /* SigningUnlockStrategy.swift in Sources */,
+				3F40F4AFEDA4D4724858763CF7D18A27 /* ST25DVMailbox.swift in Sources */,
+				F0CBD42BF2E7E3BC904CF52F21EA6D8B /* ST25DVMailboxTagIO.swift in Sources */,
+				3EB3CAE1D8C14AF40F22F4960DFBF3A4 /* TI_aes_128.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -830,22 +879,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AABE27C3432A0EAACC7BB180B6490411 /* Sources */ = {
+		A23A2155877961C44DA17E6C4DB9E69A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AF09A9702D64FB34456D8F860DC3BD76 /* Encodable.swift in Sources */,
-				13571C4DDC442BAAFAE14D6AB9406E75 /* KeychainHelper.swift in Sources */,
-				9382EA2CAAD78CB28465BB6F1DB7BA3A /* PhoneKey.swift in Sources */,
-				954D54CA01B07C6ADDCF7B49C6C453A4 /* PhoneKeyAcl.swift in Sources */,
-				BF8F5A61CD28BF6CC6BF049E6B372AE9 /* PhoneKeyAclRequest.swift in Sources */,
-				1020652F255FBCA52DD533734B2C79C9 /* PhoneKeyBulkAclRequest.swift in Sources */,
-				D02C097E707CC673649019EBBD4755B1 /* PhoneKeyCommand.swift in Sources */,
-				66F089F72229E62C83715C8511D480EE /* PhoneKeyCore.swift in Sources */,
-				5C92FD71EFCFECA76B726EDB17E5849C /* PhoneKeyCore-dummy.m in Sources */,
-				EF84DC353CA2B468BCA8FAF6E1232220 /* PhoneKeyInfoRequest.swift in Sources */,
-				401E5EEB52E24A77CB30D85A7ED3D666 /* PhoneKeyInfoResponse.swift in Sources */,
-				56A47354C602006F4B78C547330104DE /* SEError.swift in Sources */,
+				4FAD1B73D46C81A4C0436CB3FD9FD291 /* Encodable.swift in Sources */,
+				16EF91994942B3515E5CD844EF97C880 /* KeychainHelper.swift in Sources */,
+				05108B8A10F35323E0F3DFAED3700FA3 /* PhoneKey.swift in Sources */,
+				D27D3D08A15236B5E63CAE5852E4CA07 /* PhoneKeyAcl.swift in Sources */,
+				7DC357AAE4870E6F6F85DCAD7B538FC1 /* PhoneKeyAclRequest.swift in Sources */,
+				877202868E69C6D3082419134BADA12A /* PhoneKeyBulkAclRequest.swift in Sources */,
+				25A347B03E1BA1ED9DFB335543DC276F /* PhoneKeyCommand.swift in Sources */,
+				B99B1FB93A21CB73A8D7008F6759AAE5 /* PhoneKeyCore.swift in Sources */,
+				1639129AADC3FB7CDCFEE6B18E1DE60E /* PhoneKeyCore-dummy.m in Sources */,
+				EA467FAA0B4953D52C3AAA384BBE9D24 /* PhoneKeyInfoRequest.swift in Sources */,
+				04E41428E8225B2595CFF805C0344075 /* PhoneKeyInfoResponse.swift in Sources */,
+				A2B244BAC0611E8427A1A6ABA5DD4391 /* SEError.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -857,179 +906,49 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		DE1D5FA29E575675DF406E1A9F1A59DA /* Sources */ = {
+		CABD40385BFA0EAD04268B303536A1F4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8B206B1FF7A60287F0C2FFA90EA91446 /* DefaultPhoneKeyClient.swift in Sources */,
-				36C6B66A4551B9DE1393F49691F72579 /* EncryptionUnlockStrategy.swift in Sources */,
-				F08037F1C33F9F1BC64E99D9C9DDBE54 /* Ion2CharacteristicHandler.swift in Sources */,
-				428E1B6B66A8437405319BCACFD66BBA /* Ion2SigningCoordinator.swift in Sources */,
-				C5BC5DD657F833E5D9BB45C9F737962A /* MailboxTagIO.swift in Sources */,
-				2EDCC1D057B661C5B520D6D97DF0125E /* NfcAclMessage.swift in Sources */,
-				CF697B5BEE483EA2C97AAD2AD2570488 /* NfcAclProvider.swift in Sources */,
-				7B7635C9659244A438D069CB15B5DCBF /* NfcCommandMessage.swift in Sources */,
-				2C29F89B6B509164AF3758D9DCE9DDE5 /* NfcLog.swift in Sources */,
-				A47244FFBD4F9F3DE273E47EB889F655 /* NfcMailboxCoordinator.swift in Sources */,
-				5A485325CF7FFE314AD1E66C4C6D081F /* NfcProtocol.swift in Sources */,
-				9047B58429085F1837610AA1E994DA8B /* NfcResponseMessage.swift in Sources */,
-				BDC3344ED14C2B40A04DCA5548AB45A6 /* NfcRetryPolicy.swift in Sources */,
-				E837F3672DD2AD39BCB7967F70D87B36 /* NfcSigning.swift in Sources */,
-				9563AC964705AF25C323679CDA8FB355 /* NfcTransportSelector.swift in Sources */,
-				95E5A88D5F6AB6D59958692A1B345A8F /* NfcTrustedTime.swift in Sources */,
-				FFDF53B782374AD46079940BD91D0D09 /* NokeDefines.swift in Sources */,
-				F7935CA7EE9F0728910970B47DA0AF66 /* NokeDevice.swift in Sources */,
-				7E67453D694AE5D82EC5408D4B848C10 /* NokeDevice+CBPeripheralDelegate.swift in Sources */,
-				183FA6D8F9EB372638936B679AE28FE8 /* NokeDevice+Encryption.swift in Sources */,
-				28A06BC703091DD82616B22EDAC53BDD /* NokeDevice+Signing.swift in Sources */,
-				C556DB9A0849B6C5D32E04A742D68300 /* NokeDeviceManager.swift in Sources */,
-				E74C36EC4D2C8542E7A7BED0E0FB1747 /* NokeLibraryApiClient.swift in Sources */,
-				96C2805B213E221AB2E9BB68A26FB8A2 /* NokeMobileLibrary-dummy.m in Sources */,
-				4E26A5A36F0425A6F9503F62E86BD372 /* NokeMobileLibraryError.swift in Sources */,
-				F6229E710BAA5D76EBD478DDAB3CBDFB /* NokeNfcUnlock.swift in Sources */,
-				6E4A81AE4965368D1E2D6CA0B0AF48D7 /* NokePhoneKeyState.swift in Sources */,
-				BBBF52592440F36A54F49340E326466A /* NokeProtocols.swift in Sources */,
-				B5B7F0BB1A35FDEE72FC9306F3B075F8 /* NokeUnlockStrategy.swift in Sources */,
-				CB271E11851B4828D59872374C7B3D89 /* Ntag5Mailbox.swift in Sources */,
-				5F60333049FD1C1783C3C1D9100B0D0B /* Ntag5MailboxTagIO.swift in Sources */,
-				D97577CD8D8CFC5F4758550C369D5A91 /* PhoneKeyAccessService.swift in Sources */,
-				E8AF6F94344701F7EC5D44D4FFD0E64F /* PhoneKeyCommandSigner.swift in Sources */,
-				23EF4E1E08439BD9C59409E1A8575A19 /* PhoneKeyCoreClient.swift in Sources */,
-				07198EA02A66C6E340E937E505B749DE /* PhoneKeyFacade.swift in Sources */,
-				0581668AD33F74144C1998E514E7555E /* PhoneKeyModels.swift in Sources */,
-				D6C36DB6C103AFD1E16A9B1C7112BDAD /* PhoneKeyPersistence.swift in Sources */,
-				E076933B55F7B8987C44D764A0831990 /* SigningUnlockStrategy.swift in Sources */,
-				C4F2FE91929E45ECAEF4422312D3830E /* ST25DVMailbox.swift in Sources */,
-				E53A37BDB5CA5450EB4D1F618378DA8E /* ST25DVMailboxTagIO.swift in Sources */,
-				27B3850A6081715443510CD06801ADD0 /* TI_aes_128.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		02767C3831453409B63375FF80E30511 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = PhoneKeyCore;
-			target = 74C225F820BC2DA4D75303BCA002940C /* PhoneKeyCore */;
-			targetProxy = 9698E76E0136E51A2ADBD2127FF8DC76 /* PBXContainerItemProxy */;
-		};
-		44E79107544B1FC0E6C2646FE5D6512D /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = PhoneKeyCore;
-			target = 74C225F820BC2DA4D75303BCA002940C /* PhoneKeyCore */;
-			targetProxy = 5621F9A058E855803AA5182B5843B33B /* PBXContainerItemProxy */;
-		};
-		74881832B6B0F35EF11BCEA2161142E7 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "Pods-NokeMobileLibrary_Example";
-			target = E87DAD844D91790BD9F4CC13064DF41B /* Pods-NokeMobileLibrary_Example */;
-			targetProxy = A6315314CE52DF7C120B21087B3867E9 /* PBXContainerItemProxy */;
-		};
-		B00EFD7C8773FCB73565F44656F6C95F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = NokeMobileLibrary;
-			target = 5368C314D14525BB8DF7D5B53B17D420 /* NokeMobileLibrary */;
-			targetProxy = CBB632146F66F17A71BDC76FDDB2438F /* PBXContainerItemProxy */;
-		};
-		F8653A251276BD857758995802C51E30 /* PBXTargetDependency */ = {
+		0437D2B23E2C48CC9C2BE5BA4340268B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "PhoneKeyCore-PhoneKeyCore";
 			target = EB54DE6543B91371775BF8FBC346F8FD /* PhoneKeyCore-PhoneKeyCore */;
-			targetProxy = 173A45FBCFBA0A1BC897A969D3890D4C /* PBXContainerItemProxy */;
+			targetProxy = 36F0228AB72168C39EC2FD3921B46FA5 /* PBXContainerItemProxy */;
+		};
+		2ED4FFE975D2A3B88504B5D6E9303C24 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PhoneKeyCore;
+			target = 74C225F820BC2DA4D75303BCA002940C /* PhoneKeyCore */;
+			targetProxy = 0F26224C23302E40ADA7422C90360E75 /* PBXContainerItemProxy */;
+		};
+		5BC14B401B0C99368088995EF00F6C7A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PhoneKeyCore;
+			target = 74C225F820BC2DA4D75303BCA002940C /* PhoneKeyCore */;
+			targetProxy = D68ECE71EB48F45F62AF005E843E400F /* PBXContainerItemProxy */;
+		};
+		D30FDE618D88B4FF521C87032341CCF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-NokeMobileLibrary_Example";
+			target = E87DAD844D91790BD9F4CC13064DF41B /* Pods-NokeMobileLibrary_Example */;
+			targetProxy = D52BC20E0BE66A0107F6DB78B6D8833D /* PBXContainerItemProxy */;
+		};
+		FD0EF3C94D4A847B4FC1FB5323DFBC3E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NokeMobileLibrary;
+			target = 5368C314D14525BB8DF7D5B53B17D420 /* NokeMobileLibrary */;
+			targetProxy = E1EED6F326E097710AE10FC16B99E2E1 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		11109777234EA0ED4849B13C4DE25DCD /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8EE0BD7F5BB6E9B63D9E1968D920B954 /* PhoneKeyCore.release.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/PhoneKeyCore/PhoneKeyCore-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore.modulemap";
-				PRODUCT_MODULE_NAME = PhoneKeyCore;
-				PRODUCT_NAME = PhoneKeyCore;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		1A168DEEA51FC32D86361F0312FEA2F1 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 71FF76F49189E745C490546F1929D572 /* NokeMobileLibrary.release.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary.modulemap";
-				PRODUCT_MODULE_NAME = NokeMobileLibrary;
-				PRODUCT_NAME = NokeMobileLibrary;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		22705BAA09885BC718AF8E71F54A774F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6C98E1B5566263BDCFC938CC952F1BF7 /* PhoneKeyCore.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/PhoneKeyCore";
-				IBSC_MODULE = PhoneKeyCore;
-				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/ResourceBundle-PhoneKeyCore-PhoneKeyCore-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_NAME = PhoneKeyCore;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Debug;
-		};
 		232375D93636FFB3C06CA9BC15D70E2C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 8EB76524E0CC69C522C6C61902CB5F92 /* Pods-NokeMobileLibrary_Example.debug.xcconfig */;
@@ -1060,6 +979,40 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		3C41D5FBF96EC3B30B305AB167AEED42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C98E1B5566263BDCFC938CC952F1BF7 /* PhoneKeyCore.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/PhoneKeyCore/PhoneKeyCore-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore.modulemap";
+				PRODUCT_MODULE_NAME = PhoneKeyCore;
+				PRODUCT_NAME = PhoneKeyCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
@@ -1128,22 +1081,41 @@
 			};
 			name = Release;
 		};
-		4B772FB369E99022A38EF598AB6BE626 /* Release */ = {
+		5CD11E4A5DA6EEFBC3F9A70EEC69F438 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8EE0BD7F5BB6E9B63D9E1968D920B954 /* PhoneKeyCore.release.xcconfig */;
+			baseConfigurationReference = 1EF9B77509F8C38F67209CD3E7AC8FBD /* NokeMobileLibrary.debug.xcconfig */;
 			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/PhoneKeyCore";
-				IBSC_MODULE = PhoneKeyCore;
-				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/ResourceBundle-PhoneKeyCore-PhoneKeyCore-Info.plist";
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_NAME = PhoneKeyCore;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary.modulemap";
+				PRODUCT_MODULE_NAME = NokeMobileLibrary;
+				PRODUCT_NAME = NokeMobileLibrary;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Debug;
 		};
 		7D84EEFE26F446C9BCC8F009877A2BE8 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -1247,76 +1219,6 @@
 			};
 			name = Debug;
 		};
-		B19AD995CC4E197D39879371743A13BA /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6C98E1B5566263BDCFC938CC952F1BF7 /* PhoneKeyCore.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/PhoneKeyCore/PhoneKeyCore-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore.modulemap";
-				PRODUCT_MODULE_NAME = PhoneKeyCore;
-				PRODUCT_NAME = PhoneKeyCore;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		B5AD5DBEC34530D64F5D404DB65188C5 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1EF9B77509F8C38F67209CD3E7AC8FBD /* NokeMobileLibrary.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary.modulemap";
-				PRODUCT_MODULE_NAME = NokeMobileLibrary;
-				PRODUCT_NAME = NokeMobileLibrary;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
 		B8F130C1DA1AABB3AFA07E5E38A15383 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = BCA974A4FA78B63F1077A40487F51046 /* Pods-NokeMobileLibrary_Example.release.xcconfig */;
@@ -1351,6 +1253,112 @@
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		BB5F9939CDE0F62A79CD5EB72B98DDBF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C98E1B5566263BDCFC938CC952F1BF7 /* PhoneKeyCore.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/PhoneKeyCore";
+				IBSC_MODULE = PhoneKeyCore;
+				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/ResourceBundle-PhoneKeyCore-PhoneKeyCore-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_NAME = PhoneKeyCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		C0F66594F851AB512F23D3DD27BF0DBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 71FF76F49189E745C490546F1929D572 /* NokeMobileLibrary.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/NokeMobileLibrary/NokeMobileLibrary.modulemap";
+				PRODUCT_MODULE_NAME = NokeMobileLibrary;
+				PRODUCT_NAME = NokeMobileLibrary;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F2F2E04320A7D849486EC73E41B6CB43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8EE0BD7F5BB6E9B63D9E1968D920B954 /* PhoneKeyCore.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/PhoneKeyCore/PhoneKeyCore-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/PhoneKeyCore/PhoneKeyCore.modulemap";
+				PRODUCT_MODULE_NAME = PhoneKeyCore;
+				PRODUCT_NAME = PhoneKeyCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F9BC63532DF16B6F034012525BD13B39 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8EE0BD7F5BB6E9B63D9E1968D920B954 /* PhoneKeyCore.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/PhoneKeyCore";
+				IBSC_MODULE = PhoneKeyCore;
+				INFOPLIST_FILE = "Target Support Files/PhoneKeyCore/ResourceBundle-PhoneKeyCore-PhoneKeyCore-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_NAME = PhoneKeyCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
 			};
 			name = Release;
 		};
@@ -1394,15 +1402,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2CDC2B1C1EA75566BEF2289B01A3AEE0 /* Build configuration list for PBXNativeTarget "PhoneKeyCore" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				B19AD995CC4E197D39879371743A13BA /* Debug */,
-				11109777234EA0ED4849B13C4DE25DCD /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1421,15 +1420,6 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		664DE45B21B79D674D8A2D24F45675D6 /* Build configuration list for PBXNativeTarget "PhoneKeyCore-PhoneKeyCore" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				22705BAA09885BC718AF8E71F54A774F /* Debug */,
-				4B772FB369E99022A38EF598AB6BE626 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		73AE2E57B45868DD41F6E6FB83825384 /* Build configuration list for PBXNativeTarget "Pods-NokeMobileLibrary_Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1439,11 +1429,29 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		84BD47074DB4405C8CEF14FC8F934996 /* Build configuration list for PBXNativeTarget "NokeMobileLibrary" */ = {
+		7C0C666488F06FA788E7A552C58774CA /* Build configuration list for PBXNativeTarget "PhoneKeyCore" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B5AD5DBEC34530D64F5D404DB65188C5 /* Debug */,
-				1A168DEEA51FC32D86361F0312FEA2F1 /* Release */,
+				3C41D5FBF96EC3B30B305AB167AEED42 /* Debug */,
+				F2F2E04320A7D849486EC73E41B6CB43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		937FEF6551E17C7170C65BB3A8D40B76 /* Build configuration list for PBXNativeTarget "PhoneKeyCore-PhoneKeyCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB5F9939CDE0F62A79CD5EB72B98DDBF /* Debug */,
+				F9BC63532DF16B6F034012525BD13B39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF846BD4CB7A7C010D9EF84A2E4740B1 /* Build configuration list for PBXNativeTarget "NokeMobileLibrary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CD11E4A5DA6EEFBC3F9A70EEC69F438 /* Debug */,
+				C0F66594F851AB512F23D3DD27BF0DBA /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
