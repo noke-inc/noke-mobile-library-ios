@@ -20,7 +20,7 @@ import CoreBluetooth
 /// - State management (coordinator's job)
 /// - Business logic (coordinator's job)
 /// - Status interpretation (coordinator's job)
-internal final class Ion2CharacteristicHandler {
+internal final class Ion2CharacteristicHandler: Ion2SigningTransport {
     
     // MARK: - Properties
     
