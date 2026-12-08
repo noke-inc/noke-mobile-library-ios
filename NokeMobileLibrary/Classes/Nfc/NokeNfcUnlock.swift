@@ -15,6 +15,7 @@ public enum NokeNfcError: Error, CustomStringConvertible {
     case notLoggedIn
     case aclNotAvailable(mac: String)
     case aclInvalid
+    case aclRefreshFailed(String)
     case trustedTimeUnavailable
     case aclRejected(code: UInt8)
     case lockRefused(code: UInt8, reason: String)
@@ -28,6 +29,7 @@ public enum NokeNfcError: Error, CustomStringConvertible {
         case .notLoggedIn:                return "No user is set on NokeDeviceManager (currentUserId)"
         case .aclNotAvailable(let m):     return "No ACL available for \(m)"
         case .aclInvalid:                 return "The stored ACL could not be decoded"
+        case .aclRefreshFailed(let m):    return "The ACL could not be refreshed: \(m)"
         case .trustedTimeUnavailable:     return "Trusted time is not available"
         case .aclRejected(let c):         return "The lock rejected the ACL (code 0x\(String(format: "%02X", c)))"
         case .lockRefused(let c, let r):  return "The lock refused the unlock: \(r) (code 0x\(String(format: "%02X", c)))"
@@ -40,7 +42,8 @@ public enum NokeNfcError: Error, CustomStringConvertible {
 import CoreNFC
 import PhoneKeyCore
 
-/// Serves the ACL the manager already stores. Refetching is not available yet, so a forced refresh returns the same ACL.
+/// Serves the ACL the manager stores. A forced refresh (the lock rejected or expired the ACL) re-fetches
+/// the user's ACLs through `PhoneKeyAccessService`, which also stores them back in the manager.
 @available(iOS 13.0, *)
 struct ManagerAclProvider: NfcAclProvider {
     let manager: NokeDeviceManager
@@ -48,15 +51,35 @@ struct ManagerAclProvider: NfcAclProvider {
     func signedAcl(forMac mac: String?, forceRefresh: Bool,
                    completion: @escaping (Result<NfcSignedAcl, Error>) -> Void) {
         guard let mac = mac else { return completion(.failure(NokeNfcError.invalidMac(""))) }
+        guard forceRefresh else { return completion(storedAcl(forMac: mac)) }
+
+        #if compiler(>=5.5) && canImport(_Concurrency)
+        guard let userId = manager.currentUserId, let deviceId = manager.deviceID else {
+            return completion(.failure(NokeNfcError.notLoggedIn))
+        }
+        Task {
+            do {
+                try await PhoneKeyAccessService.shared.refreshAclsAsync(userId: userId, deviceId: deviceId)
+                completion(storedAcl(forMac: mac))
+            } catch {
+                completion(.failure(NokeNfcError.aclRefreshFailed("\(error)")))
+            }
+        }
+        #else
+        completion(storedAcl(forMac: mac))
+        #endif
+    }
+
+    private func storedAcl(forMac mac: String) -> Result<NfcSignedAcl, Error> {
         guard let bulk = manager.getAcl(forMac: mac) else {
-            return completion(.failure(NokeNfcError.aclNotAvailable(mac: mac)))
+            return .failure(NokeNfcError.aclNotAvailable(mac: mac))
         }
         guard let acl = Data(base64Encoded: bulk.aclBinary), !acl.isEmpty,
               let der = Data(base64Encoded: bulk.aclSignature),
               let signature = try? NfcSignatureFormat.raw64(from: der) else {
-            return completion(.failure(NokeNfcError.aclInvalid))
+            return .failure(NokeNfcError.aclInvalid)
         }
-        completion(.success(NfcSignedAcl(acl: acl, signature: signature)))
+        return .success(NfcSignedAcl(acl: acl, signature: signature))
     }
 }
 
@@ -131,6 +154,7 @@ extension NokeDeviceManager {
                 switch error {
                 case NfcCoordinatorError.aclRejected(let code): finish(.failure(.aclRejected(code: code.rawValue)))
                 case is NfcTrustedTimeError: finish(.failure(.trustedTimeUnavailable))
+                case let e as NokeNfcError: finish(.failure(e))
                 default: finish(.failure(.transport("\(error)")))
                 }
             }
