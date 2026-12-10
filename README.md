@@ -258,6 +258,18 @@ if noke.isNokeIon2() {
 * Failures such as a missing, expired or rejected ACL (`NokeDeviceSigningError.missingAcl`, `.aclRejected`, `.aclTimeInvalid`, `.invalidAclSignature`) are reported through `onFailure`. If the ACL is rejected, fetch a fresh ACL while online and try again.
 
 
+#### Unlocking over NFC: Infinite Locks (hardware type `3A`) ####
+
+Infinite locks can be unlocked by tapping the phone. NFC uses the same phone key and ACLs as ION 2; your app owns the `NFCTagReaderSession` and passes the connected ISO15693 tag to the library:
+
+```swift
+NokeDeviceManager.shared().unlockNfc(tag: tag) { result in
+    // Result<Void, NokeNfcError>, called on the main queue
+}
+```
+
+Errors that exist in BLE are reported as `NokeNfcError.signing(NokeDeviceSigningError)`. See the [Infinite NFC guide](docs/NokeMobileLibrary-Infinite-NFC-Guide.md) for requirements, prerequisites and error handling.
+
 ### Uploading Activity Logs ###
 
 The Nokē Mobile Library automatically uploads all responses from the Nokē device to the Nokē Core API for parsing.  Responses that contain activity logs are stored in the database and can be accessed using endpoints from the API.  Please see the Nokē Core API documentation for more details.
